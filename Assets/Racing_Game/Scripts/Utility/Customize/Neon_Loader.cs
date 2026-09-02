@@ -1,0 +1,21 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Neon_Loader : MonoBehaviour
+{
+    public int carID;
+    public Color[] neons;
+
+    private void Start()
+    {
+        Select_Neon(PlayerPrefs.GetInt("Car" + carID.ToString() + "Neon"));
+    }
+
+    public void Select_Neon(int id)
+    {
+       GetComponent<Projector>().material.SetColor("_Color", neons[id]);
+            PlayerPrefs.SetInt("Car" + carID.ToString() + "Neon", id);
+
+    }
+}

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c63a8e8f34bb5447b0cf9c9cfc581b2, type: 3}
+  m_Name: BMW M3
+  m_EditorClassIdentifier: 
+  Unlock: 1
+  Price: 120000
+  CompleteTrackForUnlock: {fileID: 0}
+  ShowProperty: 1
+  m_CarCaption: MAVRIX G3
+  m_CarPrefabForSelectMenu: {fileID: 0}
+  m_CarPrefab: {fileID: 5689403699340343855, guid: 9b8d79cf201ef2947b5f8e57de89499a, type: 3}
+  m_AvailibleColors:
+  - m_Color: {r: 0.4745098, g: 0.7490196, b: 0, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0, g: 0, b: 0, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 1, g: 0.8117647, b: 0, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.3433962, g: 0.3433962, b: 0.3433962, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.6603774, g: 0.058561735, b: 0.058561735, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.06155215, g: 0.20501669, b: 0.3584906, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.3647059, g: 0, b: 0.32156864, a: 1}
+    m_Smoothness: 1
+  m_Description: Car description

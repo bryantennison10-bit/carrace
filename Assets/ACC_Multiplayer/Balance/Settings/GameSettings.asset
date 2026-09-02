@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71f63cf633863ba4696631b0599241a7, type: 3}
+  m_Name: GameSettings
+  m_EditorClassIdentifier: 
+  m_MainMenuSceneName: MainMenuScene 1
+  m_DefaultRegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_RaceRegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_DriftRegimeSettings: {fileID: 11400000, guid: 23f28db9e4ec4e043a2cea2ee18120e0, type: 2}
+  m_Tracks:
+  - {fileID: 11400000, guid: 697bab8546255404d9646ae3749c3696, type: 2}
+  - {fileID: 11400000, guid: f4d7ab452cac71b479e48ea95ba514d4, type: 2}
+  - {fileID: 11400000, guid: 053724e3909886848983f665ed843404, type: 2}
+  - {fileID: 11400000, guid: 3e778b69baee53841887db26be4be228, type: 2}
+  - {fileID: 11400000, guid: 9e2c5b753df50814bb9f083ea669507e, type: 2}
+  - {fileID: 11400000, guid: 029e5396b0eeaf341b5da880252bd03a, type: 2}
+  - {fileID: 11400000, guid: fb368a0a7af47764db250027cb2d7180, type: 2}
+  - {fileID: 11400000, guid: 8c74eab0986ee9d4fbb732a94a8a9681, type: 2}
+  - {fileID: 11400000, guid: cf812a5ca685fea4aaff9bf6cc2646de, type: 2}
+  - {fileID: 11400000, guid: 03e0c2883a29e42bdb8c5e6e54ba78f8, type: 2}
+  - {fileID: 11400000, guid: 72920ed361e255d4b94283f642e253aa, type: 2}
+  - {fileID: 11400000, guid: 6d129e4c06ce4e54fb3b2d840c66887e, type: 2}
+  - {fileID: 11400000, guid: 30f5f890e8a544d43806fe6f30a917b9, type: 2}
+  - {fileID: 11400000, guid: 7a545b09230d90a4eb8515504a1c2f65, type: 2}
+  - {fileID: 11400000, guid: fa162ca6fe2535d4baf88646a9d871c7, type: 2}
+  - {fileID: 11400000, guid: 0614206240e934e41a66b208e6004fe3, type: 2}
+  m_BotNames:
+  - Aarav
+  - Vivaan
+  - Reyansh
+  - Advik
+  - Arjun
+  - Kabir
+  - Ishaan
+  - Dhruv
+  - Ayaan
+  - Vihaan
+  - Rudra
+  - Atharv
+  - Krishna
+  - Aryan
+  - Shaurya
+  - Yuvan
+  - Anaya
+  - Aadhya
+  - Kiara
+  - Myra
+  - Saanvi
+  - Anika
+  - Avni
+  - Ira
+  - Diya
+  - Tara
+  - Riya
+  - Aarohi
+  - Naira
+  - Kavya
+  - Meera
+  - Siya
+  - Arnav
+  - Laksh
+  - Neil
+  - Rohan
+  - Kian
+  - Pranav
+  - Dev
+  - Veer
+  - Tanvi
+  - Navya
+  - Ishita
+  - Aanya
+  - Mahika
+  - Trisha
+  - Vanya
+  - Sara
+  - Mohit
+  - Priya
+  - Rahul
+  - Neha
+  - Aman

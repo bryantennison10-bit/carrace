@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Starting Tracks
+  m_EditorClassIdentifier: 
+  m_GroupName: Starting Tracks
+  m_Data:
+    m_SerializedData: []
+  m_GUID: d915faa98255d4004825dd5f94e03b53
+  m_SerializeEntries:
+  - m_GUID: 2b3f264dd2d81c849a9481a852b8d79d
+    m_Address: Assets/ACC_Multiplayer/Scenes/Varanasi Heritage Circuit.unity
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SharedAssets
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 371f8bddccbdc4a4d8ada67bf7b1c6b7
+    m_Address: Assets/ACC_Multiplayer/Scenes/MTB HIMALAYA.unity
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SharedAssets
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77fdc75bd95c57d4eb47c6a8d25e0b35
+    m_Address: Assets/ACC_Multiplayer/Scenes/Delhi.unity
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SharedAssets
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba17c721427d0744abee3e19a7c2c0d4
+    m_Address: Assets/ACC_Multiplayer/Scenes/Unity Heights Circuit.unity
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SharedAssets
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: beb768b5764e9014d91f9e756d122a7e
+    m_Address: Assets/ACC_Multiplayer/Scenes/RTG.unity
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - SharedAssets
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: dff3430e24684b641a214b6fd88a844e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: bfc76511bdbf449c5aa6354440bb3c6b, type: 2}
+    - {fileID: 11400000, guid: 7fb775e0e9e6d4e5eafd1936681059e3, type: 2}

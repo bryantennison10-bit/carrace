@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"d:\\\\Yug\\\\Game Development\\\\AJ\\\\ICR_22Jan_V1\\\\Assets\" -Recurse -Filter \"*estroy*\" -Include \"*.cs\")",
+      "Bash(Select-Object FullName)",
+      "Bash(git checkout *)",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\" -Force | Select-Object Name, @{Name='Type';Expression={if\\($_.PSIsContainer\\){'Folder'}else{'File'}}} | Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\" -Recurse -Directory -ErrorAction SilentlyContinue | Select-Object -First 50 @{Name='RelPath';Expression={$_.FullName -replace [regex]::Escape\\(\"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\\\\\"\\), \"\"}} | Select-Object RelPath | Sort-Object RelPath)",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\\\\Assets\\\\Scripts\" -Recurse -Directory -ErrorAction SilentlyContinue | Select-Object -First 40 @{Name='RelPath';Expression={$_.FullName -replace [regex]::Escape\\(\"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\\\\Assets\\\\Scripts\\\\\"\\), \"\"}} | Select-Object RelPath | Sort-Object RelPath)",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\\\\Assets\\\\ACC_Multiplayer\\\\Scripts\" -Recurse -Directory | ForEach-Object {\\($_.FullName -replace [regex]::Escape\\(\"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\\\\Assets\\\\ACC_Multiplayer\\\\Scripts\\\\\"\\), \"\"\\)} | Sort-Object)",
+      "Bash(Get-ChildItem -Path \"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\" -Name \"*.csproj\")",
+      "Bash(Select-Object -First 5)",
+      "Bash(dir \"d:\\\\GAME WORK\\\\A Live projects\\\\ICR_22Jan_V1\\\\Assets\\\\Photon\" /b)"
+    ]
+  }
+}

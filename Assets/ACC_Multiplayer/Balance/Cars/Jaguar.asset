@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c63a8e8f34bb5447b0cf9c9cfc581b2, type: 3}
+  m_Name: Jaguar
+  m_EditorClassIdentifier: 
+  Unlock: 5
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 0}
+  ShowProperty: 1
+  m_CarCaption: Jagora Panther
+  m_CarPrefabForSelectMenu: {fileID: 0}
+  m_CarPrefab: {fileID: 988660308142228346, guid: 03790e64ac79c404897b7fab2993634b, type: 3}
+  m_AvailibleColors:
+  - m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_Smoothness: 0
+  - m_Color: {r: 0.93962264, g: 0.84219056, b: 0, a: 1}
+    m_Smoothness: 0.8
+  - m_Color: {r: 0.2905661, g: 0.05208257, b: 0.05208257, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 0.075080104, g: 0.21178399, b: 0.3584906, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 0.8113208, g: 0, b: 0.019089997, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.06444584, g: 0.2603773, b: 0.046671372, a: 1}
+    m_Smoothness: 0
+  - m_Color: {r: 0, g: 0, b: 0, a: 1}
+    m_Smoothness: 1
+  m_Description: Car description

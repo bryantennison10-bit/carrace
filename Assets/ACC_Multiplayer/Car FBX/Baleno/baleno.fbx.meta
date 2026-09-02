@@ -1,0 +1,384 @@
+fileFormatVersion: 2
+guid: 7e9371b1c4a59434ba57f47a96f5c001
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 8d9f83bcb9b678d4f901843ad2003c37, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: f00e5c0e84a28db47b6293f2eba23793, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bulbindf_5
+    second: {fileID: 2100000, guid: b0a1ec8bc5d7b834f89f65ca6c48ae45, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: door_10
+    second: {fileID: 2100000, guid: 632edaf244748304f8cca592f3ad5fe3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass_001.001
+    second: {fileID: 2100000, guid: 4dd13a883011a7c48b1a250b2a4c9e34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass_001.002
+    second: {fileID: 2100000, guid: 7206af693b4b7b247ab7916cebd90346, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass_002.001
+    second: {fileID: 2100000, guid: 2c0d0f8ab02923242b37c4fddc67682c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass_003.001
+    second: {fileID: 2100000, guid: 7e41482ca474bf243a4c1ecc83b53977, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grain_1
+    second: {fileID: 2100000, guid: a1ee40bb4a78d374a81887b9a5d924dd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grain_2
+    second: {fileID: 2100000, guid: c090bad7f6a40a7448b4e287447aa89e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grain_4
+    second: {fileID: 2100000, guid: 0027b112867cde44c9c018bf93b9715f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grain_8
+    second: {fileID: 2100000, guid: 67968f4d5ce5c54498385825ab82f627, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grill2_2
+    second: {fileID: 2100000, guid: 1376de1b9dc414d4db36fe3d7ae521c3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grill_2
+    second: {fileID: 2100000, guid: 041370ca3f31ea147a9052044ecf6fa0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: grill_2.001
+    second: {fileID: 2100000, guid: 8008b6beedb399b4c855d706bffee9d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: hd_7
+    second: {fileID: 2100000, guid: 821e1057fc4f08a4fb48edbadd8b2bdb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ingk_5
+    second: {fileID: 2100000, guid: c21b8bc1e0cdba54b9f0a1bf76190a3e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ingk_5.001
+    second: {fileID: 2100000, guid: 360359227be1b3a42b93cddebdec9c6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: left_front_light
+    second: {fileID: 2100000, guid: 42d8b4555bd08184a83bd5a4d12eebd7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: mirhanl_7
+    second: {fileID: 2100000, guid: 0bc3a1d402bb5a44ab385d587d6ecc33, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: misc_1
+    second: {fileID: 2100000, guid: 712534646043ab14bb09701445ff0891, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: piller_1
+    second: {fileID: 2100000, guid: 72c0376d3225c094281ee51fc3ff132b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: primary.001
+    second: {fileID: 2100000, guid: dacc566ee9d680443938a88cd12898d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_0
+    second: {fileID: 2100000, guid: dcf815cfababfd64a873ec6ff97576d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_1
+    second: {fileID: 2100000, guid: 5f25a09a0d6b847448c4f0cc1df68f27, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_2
+    second: {fileID: 2100000, guid: 7ebfe7168defdf64c88f8a1c339fa980, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_2.001
+    second: {fileID: 2100000, guid: d46165edb07f8d04797f37079dd6fc43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_3
+    second: {fileID: 2100000, guid: b16cb39e991fb4e468d676637a3d60fd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_4
+    second: {fileID: 2100000, guid: 86514f0e9aeb1df40babb7cb15419d7a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_4.001
+    second: {fileID: 2100000, guid: 74b35a3d699a0a541b47efcdb41b653b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_5
+    second: {fileID: 2100000, guid: 8898c9af9ebbbf446b1b410684afd0fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: reflector_5.001
+    second: {fileID: 2100000, guid: b7fe31e74011f3342b59bf978d927557, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: revsf_4
+    second: {fileID: 2100000, guid: 6412147916d587241a225b82d3be95d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: seat_4
+    second: {fileID: 2100000, guid: 63aa1349dda20bc45a039474893450c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sell_3
+    second: {fileID: 2100000, guid: b38450bd07ff81d47be0c630fca1c434, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: sell_4
+    second: {fileID: 2100000, guid: 4b6a702e83537c14da27826732581304, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tailght_1
+    second: {fileID: 2100000, guid: 8dd0c2423237a514d8351a16f21e8d25, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheel_4
+    second: {fileID: 2100000, guid: ba3a103d8e94dca4ca015a29052ba723, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: wheel_5
+    second: {fileID: 2100000, guid: e4a3cd1b2d83eca4ebb517744ea44a0d, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: grain.2_baseColor
+    second: {fileID: 2800000, guid: 337cea48758d89f4b96b3d95be2b459f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: grain.4_baseColor
+    second: {fileID: 2800000, guid: d7621f428fd35a146803b47d81c2caae, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: grain.8_baseColor
+    second: {fileID: 2800000, guid: 57eba8b0eed7c60468fa029244154228, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: grill.2_baseColor
+    second: {fileID: 2800000, guid: 3e83b700383cfa645b6b7bd1bd2a36b3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: left_front_light_baseColor
+    second: {fileID: 2800000, guid: a4e0dffbaf6a1be43bd729fde04a7fdd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: misc.1_baseColor
+    second: {fileID: 2800000, guid: 63e48233d8d3831409e8f157ee27d7a1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: piller.1_baseColor
+    second: {fileID: 2800000, guid: 03e0a3614923f0044818345023aa2245, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: reflector.0_baseColor
+    second: {fileID: 2800000, guid: 812a5abf8355b8c4394aac8d8d131a81, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: reflector.1_baseColor_cutoff98
+    second: {fileID: 2800000, guid: 74ad08d9bdc0b334da86c6b288c82aaa, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: reflector.3_baseColor
+    second: {fileID: 2800000, guid: 5a74e3aba829f134a9de7f16ab61c36f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: reflector.4_baseColor
+    second: {fileID: 2800000, guid: b9b996905c2675d4f8f9bc99a2baabff, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: reflector.5_baseColor
+    second: {fileID: 2800000, guid: 9614e5f3efe0ac540918a65b686a3c2c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: seat.4_baseColor
+    second: {fileID: 2800000, guid: 037ed012a7237304b84dc44ee9a69295, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: sell.4_baseColor
+    second: {fileID: 2800000, guid: 46d3842eb5f2c014d9c98d2f31d2df75, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel.4_baseColor
+    second: {fileID: 2800000, guid: 7c695e5cd6534454bbd7914c93a1695b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: wheel.5_baseColor
+    second: {fileID: 2800000, guid: 45102a69fe0f3f8488de4e637544a86b, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 1
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

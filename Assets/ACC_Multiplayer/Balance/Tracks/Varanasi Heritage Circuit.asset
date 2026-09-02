@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ed35712e248f4fb2c3bedccffae89, type: 3}
+  m_Name: Varanasi Heritage Circuit
+  m_EditorClassIdentifier: 
+  Unlock: 3
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 11400000, guid: 697bab8546255404d9646ae3749c3696, type: 2}
+  AdsNeededCount: 1
+  ShowProperty: 1
+  m_TrackName: Varanasi Heritage Circuit
+  m_TrackIcon: {fileID: 21300000, guid: 72b6926cdf0b6904abe55ca75573888a, type: 3}
+  m_LoadingImage: {fileID: 21300000, guid: 57c4bd999a7225c49aee7aa80660b610, type: 3}
+  m_SceneName: Varanasi Heritage Circuit
+  m_GameController: {fileID: 302686118638599935, guid: 3c280463919aae34c93aa5fa5dded266, type: 3}
+  m_LapsCount: 2
+  m_AIsCount: 7
+  m_RegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_MoneyForFirstPlace: 2250
+  m_Location: Uttar Pradesh, India
+  m_Description: "Race along the sacred riverside, where ancient heritage meets raw
+    speed in the heart of Varanasi\u2014India\u2019s most iconic waterfront racing
+    experience."
+  m_IsDownloadable: 1
+  m_AddressableKey: Assets/ACC_Multiplayer/Scenes/Varanasi Heritage Circuit.unity

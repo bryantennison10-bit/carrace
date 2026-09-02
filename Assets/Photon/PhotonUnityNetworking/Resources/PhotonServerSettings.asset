@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f3758f8f58fdef43803eb9be1df0608, type: 3}
+  m_Name: PhotonServerSettings
+  m_EditorClassIdentifier: 
+  AppSettings:
+    AppIdRealtime: 96022370-07ce-4589-aed1-8c48c03af802
+    AppIdFusion: 
+    AppIdChat: 33586a76-f5f6-40f8-afec-15bb67f7b25c
+    AppIdVoice: 4dad50be-15a3-4742-9de9-e0f6399c1fda
+    AppVersion: 
+    UseNameServer: 1
+    FixedRegion: in
+    Server: 
+    Port: 0
+    ProxyServer: 
+    Protocol: 0
+    EnableProtocolFallback: 1
+    AuthMode: 0
+    EnableLobbyStatistics: 0
+    NetworkLogging: 1
+  DevRegion: 
+  PunLogging: 0
+  EnableSupportLogger: 0
+  RunInBackground: 1
+  StartInOfflineMode: 0
+  RpcList:
+  - CantHearYou
+  - ChangeColour
+  - ClickRpc
+  - DestroyRpc
+  - HeresWhy
+  - DestroySpaceship
+  - Fire
+  - RespawnSpaceship
+  - RPC_ActivateShockwave
+  - RPC_ApplyHomingMissileImpact
+  - RPC_ApplyMineImpact
+  - RPC_ApplyMissileImpact
+  - RPC_ApplyShockwaveForces
+  - RPC_ApplySlowdown
+  - RPC_DestroyHomingMissile
+  - RPC_DestroyMine
+  - RPC_DestroyMineNoExplosion
+  - RPC_DestroyMissileAtPosition
+  - RPC_DestroyWaypointMissile
+  - RPC_DropMineEffect
+  - RPC_EndBoostEffects
+  - RPC_EndShieldEffects
+  - RPC_FireMissileEffect
+  - RPC_LaunchMissileEffect
+  - RPC_MissileHitShield
+  - RPC_PlaceThunderZones
+  - RPC_PowerUpCollected
+  - RPC_PowerUpCollectedAtPosition
+  - RPC_PowerUpUsed
+  - RPC_ShieldHit
+  - RPC_ShowHitEffects
+  - RPC_StartBoostEffects
+  - RPC_StartShieldEffects
+  - RPC_UpdateMissileCount
+  - RPC_WaypointMissileHitShield
+  - RPCOnFinishRace
+  - RPCRespawn
+  - RPCSetHorn
+  - UpdateTotalScore
+  DisableAutoOpenWizard: 1
+  ShowSettings: 0
+  DevRegionSetOnce: 0

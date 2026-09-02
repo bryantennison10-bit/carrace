@@ -1,0 +1,269 @@
+fileFormatVersion: 2
+guid: 6a77e962459e5fa4a9abf009e672307a
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 1502c46704c18bd4d919d78be1fb6c29, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: calip
+    second: {fileID: 2100000, guid: f5c2534b2f7520d44b5ac829bc56c8c6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: carPaint
+    second: {fileID: 2100000, guid: 93341af2279ec6f4a97ba169efaf8ca0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: glass_N
+    second: {fileID: 2100000, guid: 5e64a96f13643ae4dba933ad1c921e61, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong4
+    second: {fileID: 2100000, guid: bed309d8177437b4c808707dd0a70da4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Badge_Max1
+    second: {fileID: 2100000, guid: 716aa223dd6ee9649827db23659bfc6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_CarPaint_Trim_CarbonA_Max1
+    second: {fileID: 2100000, guid: 5f39b9d19a4400f4faf86db7516f3343, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_CarPaint_Trim_PianoBlack_Max1
+    second: {fileID: 2100000, guid: 08b24f3a930a0d84db11adea2af6a5c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Chassis_Max1
+    second: {fileID: 2100000, guid: 55cebb7b13253fe4f829b91378f26e95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Engine_Max1
+    second: {fileID: 2100000, guid: a263d4bcd537eeb4a83c5a31ad6ec564, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_GlassOpaque_Mirror_Max1
+    second: {fileID: 2100000, guid: 4e3ed62c1d038364589ecaca1b96af08, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Glass_WindowFront_Low1
+    second: {fileID: 2100000, guid: f04ee55e5222e8f4abc21bbdd26df218, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Glass_WindowSurroundFront_Low1
+    second: {fileID: 2100000, guid: b425cf8c6452dec46ab64f85a1453279, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_GrilleA_Max1
+    second: {fileID: 2100000, guid: f63c5e1f621859b4a885f8f485330b3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_InteriorTiled_Common_Max1
+    second: {fileID: 2100000, guid: bc801d5167cf50b4e8acfb6109f7b76a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Interior_Max1
+    second: {fileID: 2100000, guid: f786596e0fb421449aaa0e5094794112, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_LightBucket_Max1
+    second: {fileID: 2100000, guid: 12289e7288654d948b9e07030bf72d08, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_LightGlassNormal_Orange_Low1
+    second: {fileID: 2100000, guid: 7c27e9ff5dec9774687c52548c68ce2e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_LightGlassNormal_Red_Low1.001
+    second: {fileID: 2100000, guid: 6485834cb4f36a14bb658fffbc5e56d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_LightGlassNormal_Red_Low1.002
+    second: {fileID: 2100000, guid: 30e66f7b28d384b438aca7e90aff4fb9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Opaque_AluminumRough_Max1
+    second: {fileID: 2100000, guid: 33bebdcb978cf7e4d885c3f476a22238, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Opaque_ChromeSmooth_Max1
+    second: {fileID: 2100000, guid: 3f53446c9edf7b0439d29c2be0231d68, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Opaque_PaintSolidBlack_Max1
+    second: {fileID: 2100000, guid: 79857b1d85f6ead468a23873f5ce33ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Opaque_PlasticRoughBlack_Max1
+    second: {fileID: 2100000, guid: a35ece279218b5840a156d6ce78c8225, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Opaque_PlasticRoughBlack_Max_002
+    second: {fileID: 2100000, guid: ac3964fdcceb3974ca5c91c80efe4969, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Opaque_PlasticSmoothBlack_Max1
+    second: {fileID: 2100000, guid: 364bcde0aea82d34c9c240518ecf9b47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Opaque_RubberRough_Max1
+    second: {fileID: 2100000, guid: 0d9a768fab25c6441801247f9d1e7a71, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_RimBadge_Max1
+    second: {fileID: 2100000, guid: 1b1a72b65e343aa4c8931a22b08ffb8a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Rim_Main_Max1
+    second: {fileID: 2100000, guid: b88bccabeeb3f3448b313d1219760709, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Rim_NoTint_Max1
+    second: {fileID: 2100000, guid: 1f74b041d4c25bc4785949c5da7d2946, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: rM_Rim_Secondary_Max1
+    second: {fileID: 2100000, guid: 42264445b2d2a234e8a8ced9bee1f9ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: tyre
+    second: {fileID: 2100000, guid: 5476bf856b89e6545bbb4f89e7fbbbca, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 1
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

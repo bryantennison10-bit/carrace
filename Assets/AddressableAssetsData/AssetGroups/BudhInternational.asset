@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: BudhInternational
+  m_EditorClassIdentifier: 
+  m_GroupName: BudhInternational
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 772622506bcff452281afe4d3d8d490b
+  m_SerializeEntries:
+  - m_GUID: 483a3649c50b9424d90b0b6b87de7ee9
+    m_Address: Assets/ACC_Multiplayer/Scenes/BUDH INTERNATIONAL CIRCUIT.unity
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: dff3430e24684b641a214b6fd88a844e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: b355343fe8e6044648df8043dc3de824, type: 2}
+    - {fileID: 11400000, guid: 62bec9483f1c34067b598e4228034f9d, type: 2}

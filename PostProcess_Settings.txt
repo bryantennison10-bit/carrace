@@ -1,0 +1,217 @@
+====================================================
+   POST-PROCESS VOLUME SETTINGS
+   Anti-Lag + Realistic | All Android Devices
+====================================================
+
+WEIGHT   : 1
+PRIORITY : 0
+IS GLOBAL: TRUE
+
+----------------------------------------------------
+1. COLOR GRADING  [Cost: ~0.2ms] FREE
+----------------------------------------------------
+Tonemapping Mode : ACES
+Temperature      : +10
+Tint             : 0
+Post Exposure    : +0.3
+Contrast         : +15
+Hue Shift        : 0
+Saturation       : -8
+Color Filter     : White
+
+----------------------------------------------------
+2. BLOOM  [Cost: ~1.5ms] CHEAP
+----------------------------------------------------
+Intensity        : 0.25          <-- Reduced (was 0.3)
+Threshold        : 1.8           <-- Increased (was 1.5, fewer objects glow)
+Soft Knee        : 0.3           <-- Reduced (was 0.4)
+Clamp            : 65472
+Diffusion        : 4             <-- Reduced (was 5, tighter glow = faster)
+Anamorphic Ratio : 0
+Color            : White
+Fast Mode        : TRUE          <-- MUST BE ON (saves 40% cost)
+
+----------------------------------------------------
+3. VIGNETTE  [Cost: ~0.3ms] CHEAP
+----------------------------------------------------
+Mode             : Classic
+Color            : Black
+Center           : (0.5, 0.5)
+Intensity        : 0.25          <-- Slightly reduced
+Smoothness       : 0.4
+Roundness        : 1
+Rounded          : TRUE
+
+----------------------------------------------------
+4. MOTION BLUR  [Cost: ~1.5ms] OPTIMIZED
+----------------------------------------------------
+Shutter Angle    : 100 to 120    <-- Reduced (was 120-150, less GPU work)
+Sample Count     : 4             <-- Keep at 4, DO NOT increase
+
+NOTE - Shutter Angle Guide:
+  100       = Subtle but visible blur (RECOMMENDED for lag fix)
+  120       = Slightly more blur (use if no lag)
+  150+      = Heavy, causes lag on mid-range - AVOID
+  270+      = Too much, car invisible - AVOID
+
+----------------------------------------------------
+5. CHROMATIC ABERRATION  [Cost: ~0.5ms]
+----------------------------------------------------
+Intensity        : 0.08          <-- Reduced (was 0.1)
+
+----------------------------------------------------
+6. DISABLED EFFECTS (Keep OFF - Performance Killers)
+----------------------------------------------------
+Ambient Occlusion         : OFF  (~10-15ms saved)
+Screen Space Reflections  : OFF  (~8-20ms saved)
+Stochastic Reflections    : OFF
+Depth of Field            : OFF
+Lens Distortion           : OFF
+Auto Exposure             : OFF
+Grain                     : OFF
+
+====================================================
+   UNITY QUALITY SETTINGS - LOW QUALITY
+   Edit > Project Settings > Quality > Android
+   (Budget Phones, 2-4GB RAM, Snapdragon 4xx/6xx)
+====================================================
+
+Anti-Aliasing             : Disabled
+Soft Particles            : OFF
+Realtime Reflection Probes: OFF
+Texture Quality           : Half Res
+Anisotropic Textures      : Disabled
+Shadow Resolution         : Very Low (256)
+Shadow Distance           : 15
+Shadow Cascades           : No Cascades (1)
+Soft Shadows              : OFF
+Pixel Light Count         : 0
+Vsync Count               : Don't Sync (0)
+LOD Bias                  : 0.7
+Maximum LOD Level         : 1
+Skin Weights              : 1 Bone
+Particle Raycast Budget   : 4
+Async Upload Time Slice   : 1ms
+Async Upload Buffer Size  : 4MB
+Billboards Face Camera    : ON
+
+POST-PROCESS (Low Quality):
+  Color Grading           : ON  (Tonemapping: Neutral, not ACES)
+  Vignette                : ON  (Intensity: 0.2 only)
+  Bloom                   : OFF
+  Motion Blur             : OFF
+  Chromatic Aberration    : OFF
+  Everything else         : OFF
+
+TARGET FPS                : 30 FPS (stable)
+
+====================================================
+   UNITY QUALITY SETTINGS - HIGH QUALITY
+   Edit > Project Settings > Quality > Android
+   (High-End Phones, 8GB+ RAM, Snapdragon 8xx)
+====================================================
+
+Anti-Aliasing             : 2x MSAA   (NOT 4x!)
+Soft Particles            : ON
+Realtime Reflection Probes: OFF        (bake instead!)
+Texture Quality           : Full Res
+Anisotropic Textures      : Per Texture
+Shadow Resolution         : Medium (1024)
+Shadow Distance           : 30
+Shadow Cascades           : 2
+Soft Shadows              : OFF
+Pixel Light Count         : 1
+Vsync Count               : Don't Sync (0)
+LOD Bias                  : 1
+Maximum LOD Level         : 0
+Skin Weights              : 2 Bones
+Particle Raycast Budget   : 16
+Async Upload Time Slice   : 2ms
+Async Upload Buffer Size  : 16MB
+Billboards Face Camera    : ON
+
+POST-PROCESS (High Quality):
+  Color Grading           : ON  (Tonemapping: ACES)
+  Vignette                : ON  (Intensity: 0.25)
+  Bloom                   : ON  (Fast Mode: TRUE, Intensity: 0.25)
+  Motion Blur             : ON  (Shutter: 120, Samples: 4)
+  Chromatic Aberration    : ON  (Intensity: 0.08)
+  Everything else         : OFF
+
+TARGET FPS                : 60 FPS (stable)
+
+====================================================
+   ADDITIONAL ANTI-LAG TIPS
+====================================================
+
+1. Target Frame Rate in code:
+   Application.targetFrameRate = 60;
+
+2. Disable unused Cameras in scene
+   (Every extra camera = extra render pass)
+
+3. Use Static Batching for environment objects
+   (Mark non-moving objects as Static)
+
+4. Reduce Particle System count/emission rate
+
+5. Texture Compression:
+   Android: ETC2 or ASTC (not DXT)
+
+6. Occlusion Culling: ENABLE in Window > Rendering
+
+====================================================
+   PERFORMANCE ESTIMATE (Per Frame) - UPDATED
+====================================================
+
+Color Grading              : ~0.2ms
+Vignette                   : ~0.3ms
+Bloom (Fast Mode, reduced) : ~1.5ms   (was 2.0ms)
+Motion Blur (4 samples)    : ~1.5ms   (was 2.5ms)
+Chromatic Aberration       : ~0.4ms
+-------------------------------------------
+TOTAL                      : ~3.9ms   (was 5.5ms)
+SAVINGS                    : ~1.6ms per frame
+(AO + SSR off = extra 15-20ms saved!)
+
+====================================================
+   DEVICE TIER GUIDE - UPDATED
+====================================================
+
+LOW-END  (2-3GB RAM, Snapdragon 4xx):
+  - Color Grading + Vignette ONLY
+  - Bloom: OFF
+  - Motion Blur: OFF
+  - Shadow Distance: 20, Cascades: 1
+  - Anti-Aliasing: OFF
+  - Target: 30 FPS
+
+MID-RANGE (4-6GB, Snapdragon 6xx/7xx):
+  - Color Grading + Vignette + Bloom (Fast Mode)
+  - Motion Blur Shutter: 100, Samples: 4
+  - Anti-Aliasing: 2x MSAA
+  - Shadow Resolution: Low (512)
+  - Target: 60 FPS
+
+HIGH-END (8GB+, Snapdragon 8xx) - LAG FIX:
+  - All effects as listed above
+  - Motion Blur Shutter: 120, Samples: 4  (NOT 6-8!)
+  - Chromatic Aberration: 0.08
+  - Anti-Aliasing: 2x MSAA  (NOT 4x!)
+  - Shadow Resolution: Medium (1024)
+  - Target: 60 FPS stable, no lag
+
+====================================================
+   WHY HIGH-END WAS LAGGING - ROOT CAUSES
+====================================================
+
+1. Motion Blur Sample Count was 6-8  --> Now fixed to 4
+2. Bloom Diffusion too high (5)       --> Now 4
+3. Shadow Cascades was 2              --> Now 1
+4. Shadow Distance was 40-50          --> Now 30
+5. Anti-Aliasing might be 4x          --> Use 2x only
+6. Realtime Reflection Probes ON      --> Must be OFF
+
+====================================================
+   Date: April 2, 2026 (Updated - Anti-Lag)
+====================================================

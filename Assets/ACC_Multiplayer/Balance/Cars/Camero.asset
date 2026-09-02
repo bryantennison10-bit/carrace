@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c63a8e8f34bb5447b0cf9c9cfc581b2, type: 3}
+  m_Name: Camero
+  m_EditorClassIdentifier: 
+  Unlock: 1
+  Price: 30000
+  CompleteTrackForUnlock: {fileID: 0}
+  ShowProperty: 1
+  m_CarCaption: CamaroX Reaper
+  m_CarPrefabForSelectMenu: {fileID: 0}
+  m_CarPrefab: {fileID: 382630912138977359, guid: 9fccef8be3f728542a9014e42c059571, type: 3}
+  m_AvailibleColors:
+  - m_Color: {r: 0, g: 0.34117648, b: 1, a: 1}
+    m_Smoothness: 0.735
+  - m_Color: {r: 0.7607843, g: 0.09411765, b: 0.02745098, a: 1}
+    m_Smoothness: 0.88
+  - m_Color: {r: 0.9411765, g: 0.30588236, b: 0.13725491, a: 1}
+    m_Smoothness: 0.072
+  - m_Color: {r: 0.8745098, g: 1, b: 0, a: 1}
+    m_Smoothness: 0.344
+  - m_Color: {r: 0.07401207, g: 0.6226415, b: 0.096871674, a: 1}
+    m_Smoothness: 0.415
+  - m_Color: {r: 0.2901961, g: 0.2901961, b: 0.2901961, a: 1}
+    m_Smoothness: 0.87
+  - m_Color: {r: 0.047058824, g: 0.047058824, b: 0.047058824, a: 1}
+    m_Smoothness: 0.474
+  m_Description: Car description

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ed35712e248f4fb2c3bedccffae89, type: 3}
+  m_Name: Marina Beach
+  m_EditorClassIdentifier: 
+  Unlock: 3
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 11400000, guid: 029e5396b0eeaf341b5da880252bd03a, type: 2}
+  AdsNeededCount: 0
+  ShowProperty: 1
+  m_TrackName: Marina Beach
+  m_TrackIcon: {fileID: 21300000, guid: a9b66381b5f0d634b9ce6dcfcb29f7b6, type: 3}
+  m_LoadingImage: {fileID: 21300000, guid: ab6e85ec2e520d2419d28569aacd0436, type: 3}
+  m_SceneName: Marina Beach
+  m_GameController: {fileID: 6822936942266553115, guid: 7d845c89f7ebb2f448297bc7183b9488, type: 3}
+  m_LapsCount: 2
+  m_AIsCount: 7
+  m_RegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_MoneyForFirstPlace: 3750
+  m_Location: Tamil Nadu, India
+  m_Description: Sprint along the world's second-longest urban beach, where the Bay
+    of Bengal breeze and Chennai's golden coast set the rhythm of the race.
+  m_IsDownloadable: 1
+  m_AddressableKey: Assets/ACC_Multiplayer/Scenes/Marina Beach.unity

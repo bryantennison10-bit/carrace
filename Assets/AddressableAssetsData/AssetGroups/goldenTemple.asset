@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: goldenTemple
+  m_EditorClassIdentifier: 
+  m_GroupName: goldenTemple
+  m_Data:
+    m_SerializedData: []
+  m_GUID: 76d07e42b7e304becb816f527610e6a6
+  m_SerializeEntries:
+  - m_GUID: bcc0f93a187a61d4bb506d3d3386e8de
+    m_Address: Assets/ACC_Multiplayer/Scenes/Amritsar.unity
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 0
+  m_Settings: {fileID: 11400000, guid: dff3430e24684b641a214b6fd88a844e, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 987e1cfaa5404476c964f010a058b0cf, type: 2}
+    - {fileID: 11400000, guid: c6b88c4c7510349229c89b9e113c01b3, type: 2}

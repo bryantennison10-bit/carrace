@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ed35712e248f4fb2c3bedccffae89, type: 3}
+  m_Name: Atal Tunnel
+  m_EditorClassIdentifier: 
+  Unlock: 3
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 11400000, guid: 7a545b09230d90a4eb8515504a1c2f65, type: 2}
+  AdsNeededCount: 3
+  ShowProperty: 1
+  m_TrackName: Atal Tunnel
+  m_TrackIcon: {fileID: 21300000, guid: b90911095bfb49e4c8b10b1528a20511, type: 3}
+  m_LoadingImage: {fileID: 21300000, guid: 84ed836c1df2dfb49b9099cb62d5e337, type: 3}
+  m_SceneName: Atal Tunnel
+  m_GameController: {fileID: 6633069945288056185, guid: ea158e5cc43774142b1cc01e70527a9b, type: 3}
+  m_LapsCount: 2
+  m_AIsCount: 7
+  m_RegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_MoneyForFirstPlace: 4750
+  m_Location: Himachal Pradesh, India
+  m_Description: Tear through the world's longest high-altitude highway tunnel, where
+    the mighty Himalayas meet engineering marvel and pure adrenaline.
+  m_IsDownloadable: 1
+  m_AddressableKey: Assets/ACC_Multiplayer/Scenes/Atal Tunnel.unity

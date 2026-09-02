@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ed35712e248f4fb2c3bedccffae89, type: 3}
+  m_Name: GTB CIRCUIT
+  m_EditorClassIdentifier: 
+  Unlock: 3
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 11400000, guid: cf812a5ca685fea4aaff9bf6cc2646de, type: 2}
+  AdsNeededCount: 0
+  ShowProperty: 1
+  m_TrackName: GTB CIRCUIT
+  m_TrackIcon: {fileID: 21300000, guid: 39e157d1edfd5e14d87c03e06c610287, type: 3}
+  m_LoadingImage: {fileID: 21300000, guid: beef75b6787752744ab2b8b29dabb40a, type: 3}
+  m_SceneName: BUDH INTERNATIONAL CIRCUIT
+  m_GameController: {fileID: 8114632674439954150, guid: 6b73ca3df98bb441bb5beb8f8154c7a8, type: 3}
+  m_LapsCount: 2
+  m_AIsCount: 7
+  m_RegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_MoneyForFirstPlace: 4000
+  m_Location: Uttar Pradesh, India
+  m_Description: Take on India's legendary Buddh International Circuit, where F1-grade
+    corners and roaring straights demand precision, courage, and pure racing instinct.
+  m_IsDownloadable: 1
+  m_AddressableKey: Assets/ACC_Multiplayer/Scenes/BUDH INTERNATIONAL CIRCUIT.unity

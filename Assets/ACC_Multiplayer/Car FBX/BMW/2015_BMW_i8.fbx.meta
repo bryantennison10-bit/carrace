@@ -1,0 +1,239 @@
+fileFormatVersion: 2
+guid: 97bf85332659e2841ad201acd0be9ffa
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Base_Material1
+    second: {fileID: 2100000, guid: f74a4a40e7e55a2419e8186603946f30, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017CalliperGloss_Material1
+    second: {fileID: 2100000, guid: 1804c77743de32545b95d173e040cfb6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Carbon1_Material1
+    second: {fileID: 2100000, guid: 2c941d366414a4340adc04369636753d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Coloured_Material1
+    second: {fileID: 2100000, guid: 720b09bc4f591d2469b1ea39a09e480c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Grille1A_Material1
+    second: {fileID: 2100000, guid: 48ece188a53af814bbd02c40ae04f077, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Grille3A_Material1
+    second: {fileID: 2100000, guid: 845a9fa09086c85419fba7f583217608, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017InteriorB_Material1
+    second: {fileID: 2100000, guid: 02728e17cbd98154d87937f10ed8bf27, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017LightA_Material1
+    second: {fileID: 2100000, guid: 09e8709e4ea5406448e8471e970cc64d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Paint_Material1
+    second: {fileID: 2100000, guid: 0c31c8c2153ba3348a5a7629df5e4126, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Window_Material1
+    second: {fileID: 2100000, guid: 05ae50e1d216ec24daf24cc71636bc8b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Window_Material1.001
+    second: {fileID: 2100000, guid: f7d5cd826f5237242a7bd10b92d8bb40, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8RewardRecycled_2017_Wheel1A_3D_3DWheel2A_Material1
+    second: {fileID: 2100000, guid: 2f2a969b5e108f04baa6bfe1469dfc4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: blue
+    second: {fileID: 2100000, guid: 00b9c711969f10a4da5b707cdaf77711, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: red_glass
+    second: {fileID: 2100000, guid: 139a7293f46c85f4b8d3b5ce273fa32c, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017CalliperGloss_Material1_normal
+    second: {fileID: 2800000, guid: 9b351b67dd3f76e4baf41eab2cad1c56, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Carbon1_Material1_baseColor
+    second: {fileID: 2800000, guid: 6cab7cc61928e00428e9e5c93df3fbdd, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Carbon1_Material1_normal
+    second: {fileID: 2800000, guid: 67ef5507f3d54334f836743651e6c22c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Coloured_Material1_baseColor
+    second: {fileID: 2800000, guid: f9efefd64ab86b44ebb41262146d2a98, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Grille1A_Material1_baseColor
+    second: {fileID: 2800000, guid: f5689d3f36cfca748a2f6d31d77da1e2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Grille3A_Material1_baseColor
+    second: {fileID: 2800000, guid: 634bbc9a5943f9249828c9832a59a38e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017Grille3A_Material1_normal
+    second: {fileID: 2800000, guid: e10486efe0f3bd74780862d0cf0c1ba9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017InteriorB_Material1_baseColor
+    second: {fileID: 2800000, guid: 99c467bec51715a43be18a17a3650037, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017InteriorB_Material1_normal
+    second: {fileID: 2800000, guid: 9e25c73868a6d4140b23737a45cf4b7b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8Elite_2017LightA_Material1_baseColor
+    second: {fileID: 2800000, guid: 70c29525e4bcdb743aca8d6bd0c5a423, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8RewardRecycled_2017_Wheel1A_3D_3DWheel2A_Material1_baseColor
+    second: {fileID: 2800000, guid: adfe6f2ea74a5254da76849e18865b63, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bBMW_i8RewardRecycled_2017_Wheel1A_3D_3DWheel2A_Material1_normal
+    second: {fileID: 2800000, guid: d133055462ed5764f9601458621ab159, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 1
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 1
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

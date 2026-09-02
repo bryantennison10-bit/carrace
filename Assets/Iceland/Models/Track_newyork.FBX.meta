@@ -1,0 +1,6066 @@
+fileFormatVersion: 2
+guid: ba54d9e263ad2aa4e9bdcfb254d0a839
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Banner A
+  - first:
+      1: 100002
+    second: Banner A001
+  - first:
+      1: 100004
+    second: Banner A002
+  - first:
+      1: 100006
+    second: Banner A003
+  - first:
+      1: 100008
+    second: Banner A004
+  - first:
+      1: 100010
+    second: Banner A005
+  - first:
+      1: 100012
+    second: Banner A006
+  - first:
+      1: 100014
+    second: Banner A007
+  - first:
+      1: 100016
+    second: Banner A008
+  - first:
+      1: 100018
+    second: Bouy
+  - first:
+      1: 100020
+    second: Bouy001
+  - first:
+      1: 100022
+    second: Bouy002
+  - first:
+      1: 100024
+    second: Bouy003
+  - first:
+      1: 100026
+    second: Bouy004
+  - first:
+      1: 100028
+    second: Bouy005
+  - first:
+      1: 100030
+    second: Bouy006
+  - first:
+      1: 100032
+    second: Box001
+  - first:
+      1: 100034
+    second: Box002
+  - first:
+      1: 100036
+    second: Box003
+  - first:
+      1: 100038
+    second: Bridge KL
+  - first:
+      1: 100040
+    second: Bridge pillar A
+  - first:
+      1: 100042
+    second: Bridge pillar B
+  - first:
+      1: 100044
+    second: Flash Light
+  - first:
+      1: 100046
+    second: Flash Light001
+  - first:
+      1: 100048
+    second: Flash Light002
+  - first:
+      1: 100050
+    second: Flash Light003
+  - first:
+      1: 100052
+    second: Flash Light004
+  - first:
+      1: 100054
+    second: Flash Light005
+  - first:
+      1: 100056
+    second: Flash Light006
+  - first:
+      1: 100058
+    second: Ground Light
+  - first:
+      1: 100060
+    second: Ground Light001
+  - first:
+      1: 100062
+    second: Ground Light002
+  - first:
+      1: 100064
+    second: Ground Light003
+  - first:
+      1: 100066
+    second: Ground Light004
+  - first:
+      1: 100068
+    second: Ground Light005
+  - first:
+      1: 100070
+    second: Ground Light006
+  - first:
+      1: 100072
+    second: Ground Light007
+  - first:
+      1: 100074
+    second: Ground Light008
+  - first:
+      1: 100076
+    second: Ground Light009
+  - first:
+      1: 100078
+    second: Ground Light010
+  - first:
+      1: 100080
+    second: Ground Light011
+  - first:
+      1: 100082
+    second: Ground Light012
+  - first:
+      1: 100084
+    second: Ground Light013
+  - first:
+      1: 100086
+    second: Ground Light014
+  - first:
+      1: 100088
+    second: Ground Light015
+  - first:
+      1: 100090
+    second: Ground Light016
+  - first:
+      1: 100092
+    second: Ground Light017
+  - first:
+      1: 100094
+    second: Ground Light018
+  - first:
+      1: 100096
+    second: Ground Light019
+  - first:
+      1: 100098
+    second: Ground Light020
+  - first:
+      1: 100100
+    second: Ground Light021
+  - first:
+      1: 100102
+    second: Ground Light022
+  - first:
+      1: 100104
+    second: Ground Light023
+  - first:
+      1: 100106
+    second: Ground Light024
+  - first:
+      1: 100108
+    second: Ground Light025
+  - first:
+      1: 100110
+    second: Ground Light026
+  - first:
+      1: 100112
+    second: Ground Light027
+  - first:
+      1: 100114
+    second: Ground Light028
+  - first:
+      1: 100116
+    second: Ground Light029
+  - first:
+      1: 100118
+    second: Ground Light030
+  - first:
+      1: 100120
+    second: Ground Light031
+  - first:
+      1: 100122
+    second: Ground Light032
+  - first:
+      1: 100124
+    second: Ground Light033
+  - first:
+      1: 100126
+    second: Ground Light034
+  - first:
+      1: 100128
+    second: Ground Light035
+  - first:
+      1: 100130
+    second: Ground Light036
+  - first:
+      1: 100132
+    second: Ground Light037
+  - first:
+      1: 100134
+    second: Ground Light038
+  - first:
+      1: 100136
+    second: Ground Light039
+  - first:
+      1: 100138
+    second: Ground Light040
+  - first:
+      1: 100140
+    second: Ground Light041
+  - first:
+      1: 100142
+    second: Ground Light042
+  - first:
+      1: 100144
+    second: Ground Light043
+  - first:
+      1: 100146
+    second: Ground Light044
+  - first:
+      1: 100148
+    second: Ground Light045
+  - first:
+      1: 100150
+    second: Ground Light046
+  - first:
+      1: 100152
+    second: Ground Light047
+  - first:
+      1: 100154
+    second: Ground Light048
+  - first:
+      1: 100156
+    second: Ground Light049
+  - first:
+      1: 100158
+    second: Ground Light050
+  - first:
+      1: 100160
+    second: Ground Light051
+  - first:
+      1: 100162
+    second: Ground Light052
+  - first:
+      1: 100164
+    second: Ground Light053
+  - first:
+      1: 100166
+    second: Ground Light054
+  - first:
+      1: 100168
+    second: Ground Light055
+  - first:
+      1: 100170
+    second: Ground Light056
+  - first:
+      1: 100172
+    second: Ground Light057
+  - first:
+      1: 100174
+    second: Ground Light058
+  - first:
+      1: 100176
+    second: Ground Light059
+  - first:
+      1: 100178
+    second: Ground Light060
+  - first:
+      1: 100180
+    second: Ground Light061
+  - first:
+      1: 100182
+    second: Ground Light062
+  - first:
+      1: 100184
+    second: Ground Light063
+  - first:
+      1: 100186
+    second: Ground Light064
+  - first:
+      1: 100188
+    second: Ground Light065
+  - first:
+      1: 100190
+    second: Ground Light066
+  - first:
+      1: 100192
+    second: Ground Light067
+  - first:
+      1: 100194
+    second: Ground Light068
+  - first:
+      1: 100196
+    second: Ground Light069
+  - first:
+      1: 100198
+    second: Ground Light070
+  - first:
+      1: 100200
+    second: Ground Light071
+  - first:
+      1: 100202
+    second: Ground Light072
+  - first:
+      1: 100204
+    second: Ground Light073
+  - first:
+      1: 100206
+    second: Ground Light074
+  - first:
+      1: 100208
+    second: Ground Light075
+  - first:
+      1: 100210
+    second: Ground Light076
+  - first:
+      1: 100212
+    second: Ground Light077
+  - first:
+      1: 100214
+    second: Ground Light078
+  - first:
+      1: 100216
+    second: low
+  - first:
+      1: 100218
+    second: low001
+  - first:
+      1: 100220
+    second: low002
+  - first:
+      1: 100222
+    second: low003
+  - first:
+      1: 100224
+    second: low016
+  - first:
+      1: 100226
+    second: low019
+  - first:
+      1: 100228
+    second: low020
+  - first:
+      1: 100230
+    second: low021
+  - first:
+      1: 100232
+    second: low022
+  - first:
+      1: 100234
+    second: low023
+  - first:
+      1: 100236
+    second: low024
+  - first:
+      1: 100238
+    second: low025
+  - first:
+      1: 100240
+    second: low026
+  - first:
+      1: 100242
+    second: low027
+  - first:
+      1: 100244
+    second: low028
+  - first:
+      1: 100246
+    second: low029
+  - first:
+      1: 100248
+    second: low030
+  - first:
+      1: 100250
+    second: low031
+  - first:
+      1: 100252
+    second: low032
+  - first:
+      1: 100254
+    second: low033
+  - first:
+      1: 100256
+    second: low034
+  - first:
+      1: 100258
+    second: low035
+  - first:
+      1: 100260
+    second: low036
+  - first:
+      1: 100262
+    second: low037
+  - first:
+      1: 100264
+    second: low038
+  - first:
+      1: 100266
+    second: low039
+  - first:
+      1: 100268
+    second: low040
+  - first:
+      1: 100270
+    second: low041
+  - first:
+      1: 100272
+    second: low042
+  - first:
+      1: 100274
+    second: low043
+  - first:
+      1: 100276
+    second: low044
+  - first:
+      1: 100278
+    second: low045
+  - first:
+      1: 100280
+    second: low046
+  - first:
+      1: 100282
+    second: low047
+  - first:
+      1: 100284
+    second: low048
+  - first:
+      1: 100286
+    second: low049
+  - first:
+      1: 100288
+    second: low050
+  - first:
+      1: 100290
+    second: low051
+  - first:
+      1: 100292
+    second: low052
+  - first:
+      1: 100294
+    second: low053
+  - first:
+      1: 100296
+    second: low054
+  - first:
+      1: 100298
+    second: low055
+  - first:
+      1: 100300
+    second: low056
+  - first:
+      1: 100302
+    second: low057
+  - first:
+      1: 100304
+    second: low058
+  - first:
+      1: 100306
+    second: low059
+  - first:
+      1: 100308
+    second: low060
+  - first:
+      1: 100310
+    second: low061
+  - first:
+      1: 100312
+    second: low062
+  - first:
+      1: 100314
+    second: low063
+  - first:
+      1: 100316
+    second: Object001
+  - first:
+      1: 100318
+    second: Object002
+  - first:
+      1: 100320
+    second: Object003
+  - first:
+      1: 100322
+    second: Object004
+  - first:
+      1: 100324
+    second: Object005
+  - first:
+      1: 100326
+    second: Object006
+  - first:
+      1: 100328
+    second: Object007
+  - first:
+      1: 100330
+    second: Object008
+  - first:
+      1: 100332
+    second: Object009
+  - first:
+      1: 100334
+    second: Object010
+  - first:
+      1: 100336
+    second: Object011
+  - first:
+      1: 100338
+    second: Object047
+  - first:
+      1: 100340
+    second: Object048
+  - first:
+      1: 100342
+    second: Object049
+  - first:
+      1: 100344
+    second: Object050
+  - first:
+      1: 100346
+    second: Object051
+  - first:
+      1: 100348
+    second: Object052
+  - first:
+      1: 100350
+    second: Object053
+  - first:
+      1: 100352
+    second: Object054
+  - first:
+      1: 100354
+    second: Object055
+  - first:
+      1: 100356
+    second: Object056
+  - first:
+      1: 100358
+    second: Object057
+  - first:
+      1: 100360
+    second: Object058
+  - first:
+      1: 100362
+    second: Object059
+  - first:
+      1: 100364
+    second: Object060
+  - first:
+      1: 100366
+    second: Object061
+  - first:
+      1: 100368
+    second: Object062
+  - first:
+      1: 100370
+    second: Object063
+  - first:
+      1: 100372
+    second: Object064
+  - first:
+      1: 100374
+    second: Object065
+  - first:
+      1: 100376
+    second: Object066
+  - first:
+      1: 100378
+    second: Object067
+  - first:
+      1: 100380
+    second: Object068
+  - first:
+      1: 100382
+    second: Object069
+  - first:
+      1: 100384
+    second: Object070
+  - first:
+      1: 100386
+    second: Object071
+  - first:
+      1: 100388
+    second: Object072
+  - first:
+      1: 100390
+    second: Object073
+  - first:
+      1: 100392
+    second: Object074
+  - first:
+      1: 100394
+    second: Object075
+  - first:
+      1: 100396
+    second: Object076
+  - first:
+      1: 100398
+    second: Object077
+  - first:
+      1: 100400
+    second: Object078
+  - first:
+      1: 100402
+    second: Object079
+  - first:
+      1: 100404
+    second: Object080
+  - first:
+      1: 100406
+    second: Object081
+  - first:
+      1: 100408
+    second: Object082
+  - first:
+      1: 100410
+    second: Object083
+  - first:
+      1: 100412
+    second: Object084
+  - first:
+      1: 100414
+    second: Object085
+  - first:
+      1: 100416
+    second: Object086
+  - first:
+      1: 100418
+    second: Object087
+  - first:
+      1: 100420
+    second: Object088
+  - first:
+      1: 100422
+    second: Object089
+  - first:
+      1: 100424
+    second: Object090
+  - first:
+      1: 100426
+    second: Object091
+  - first:
+      1: 100428
+    second: Object092
+  - first:
+      1: 100430
+    second: Object093
+  - first:
+      1: 100432
+    second: Object094
+  - first:
+      1: 100434
+    second: Object095
+  - first:
+      1: 100436
+    second: Object096
+  - first:
+      1: 100438
+    second: Object097
+  - first:
+      1: 100440
+    second: Object098
+  - first:
+      1: 100442
+    second: Object099
+  - first:
+      1: 100444
+    second: Object100
+  - first:
+      1: 100446
+    second: Object101
+  - first:
+      1: 100448
+    second: Object102
+  - first:
+      1: 100450
+    second: Object103
+  - first:
+      1: 100452
+    second: Object104
+  - first:
+      1: 100454
+    second: Object105
+  - first:
+      1: 100456
+    second: Object106
+  - first:
+      1: 100458
+    second: Object115
+  - first:
+      1: 100460
+    second: Object116
+  - first:
+      1: 100462
+    second: Object117
+  - first:
+      1: 100464
+    second: Object118
+  - first:
+      1: 100466
+    second: Object119
+  - first:
+      1: 100468
+    second: Object120
+  - first:
+      1: 100470
+    second: Object121
+  - first:
+      1: 100472
+    second: Object122
+  - first:
+      1: 100474
+    second: Object123
+  - first:
+      1: 100476
+    second: Object124
+  - first:
+      1: 100478
+    second: Object125
+  - first:
+      1: 100480
+    second: Object126
+  - first:
+      1: 100482
+    second: Object127
+  - first:
+      1: 100484
+    second: Object128
+  - first:
+      1: 100486
+    second: Object129
+  - first:
+      1: 100488
+    second: Object130
+  - first:
+      1: 100490
+    second: Object131
+  - first:
+      1: 100492
+    second: Object132
+  - first:
+      1: 100494
+    second: Object133
+  - first:
+      1: 100496
+    second: Object134
+  - first:
+      1: 100498
+    second: Object135
+  - first:
+      1: 100500
+    second: Object136
+  - first:
+      1: 100502
+    second: Object137
+  - first:
+      1: 100504
+    second: Object138
+  - first:
+      1: 100506
+    second: Object139
+  - first:
+      1: 100508
+    second: Object140
+  - first:
+      1: 100510
+    second: Object141
+  - first:
+      1: 100512
+    second: Object142
+  - first:
+      1: 100514
+    second: Object143
+  - first:
+      1: 100516
+    second: Object144
+  - first:
+      1: 100518
+    second: Object145
+  - first:
+      1: 100520
+    second: Object146
+  - first:
+      1: 100522
+    second: Object147
+  - first:
+      1: 100524
+    second: Object148
+  - first:
+      1: 100526
+    second: Object149
+  - first:
+      1: 100528
+    second: Object150
+  - first:
+      1: 100530
+    second: Object151
+  - first:
+      1: 100532
+    second: Object152
+  - first:
+      1: 100534
+    second: Object153
+  - first:
+      1: 100536
+    second: Object154
+  - first:
+      1: 100538
+    second: Object155
+  - first:
+      1: 100540
+    second: Object156
+  - first:
+      1: 100542
+    second: Object157
+  - first:
+      1: 100544
+    second: Object158
+  - first:
+      1: 100546
+    second: Object159
+  - first:
+      1: 100548
+    second: Object160
+  - first:
+      1: 100550
+    second: Object161
+  - first:
+      1: 100552
+    second: Object162
+  - first:
+      1: 100554
+    second: Object163
+  - first:
+      1: 100556
+    second: Object164
+  - first:
+      1: 100558
+    second: Object165
+  - first:
+      1: 100560
+    second: Object166
+  - first:
+      1: 100562
+    second: Object167
+  - first:
+      1: 100564
+    second: Object168
+  - first:
+      1: 100566
+    second: Object169
+  - first:
+      1: 100568
+    second: Object170
+  - first:
+      1: 100570
+    second: Object171
+  - first:
+      1: 100572
+    second: Object172
+  - first:
+      1: 100574
+    second: Object173
+  - first:
+      1: 100576
+    second: Object174
+  - first:
+      1: 100578
+    second: Object175
+  - first:
+      1: 100580
+    second: Object176
+  - first:
+      1: 100582
+    second: Object177
+  - first:
+      1: 100584
+    second: Object178
+  - first:
+      1: 100586
+    second: Object179
+  - first:
+      1: 100588
+    second: Object180
+  - first:
+      1: 100590
+    second: Object181
+  - first:
+      1: 100592
+    second: Object182
+  - first:
+      1: 100594
+    second: Object183
+  - first:
+      1: 100596
+    second: Object184
+  - first:
+      1: 100598
+    second: Object185
+  - first:
+      1: 100600
+    second: Object186
+  - first:
+      1: 100602
+    second: Object187
+  - first:
+      1: 100604
+    second: Object188
+  - first:
+      1: 100606
+    second: Object189
+  - first:
+      1: 100608
+    second: Object190
+  - first:
+      1: 100610
+    second: Object191
+  - first:
+      1: 100612
+    second: Object192
+  - first:
+      1: 100614
+    second: Object193
+  - first:
+      1: 100616
+    second: Object194
+  - first:
+      1: 100618
+    second: Object195
+  - first:
+      1: 100620
+    second: Object196
+  - first:
+      1: 100622
+    second: Object197
+  - first:
+      1: 100624
+    second: Object198
+  - first:
+      1: 100626
+    second: Object199
+  - first:
+      1: 100628
+    second: Racing Gate
+  - first:
+      1: 100630
+    second: Red_tire_steak
+  - first:
+      1: 100632
+    second: Red_tire_steak001
+  - first:
+      1: 100634
+    second: Red_tire_steak002
+  - first:
+      1: 100636
+    second: Red_tire_steak003
+  - first:
+      1: 100638
+    second: Red_tire_steak004
+  - first:
+      1: 100640
+    second: Red_tire_steak005
+  - first:
+      1: 100642
+    second: Red_tire_steak006
+  - first:
+      1: 100644
+    second: Red_tire_steak007
+  - first:
+      1: 100646
+    second: Red_tire_steak008
+  - first:
+      1: 100648
+    second: Red_tire_steak009
+  - first:
+      1: 100650
+    second: Red_tire_steak010
+  - first:
+      1: 100652
+    second: Red_tire_steak011
+  - first:
+      1: 100654
+    second: Red_tire_steak012
+  - first:
+      1: 100656
+    second: Red_tire_steak013
+  - first:
+      1: 100658
+    second: Road
+  - first:
+      1: 100660
+    second: Road Arrow
+  - first:
+      1: 100662
+    second: Road Arrow001
+  - first:
+      1: 100664
+    second: Road Arrow002
+  - first:
+      1: 100666
+    second: Road Arrow003
+  - first:
+      1: 100668
+    second: Road Arrow004
+  - first:
+      1: 100670
+    second: Road Arrow005
+  - first:
+      1: 100672
+    second: Road Arrow006
+  - first:
+      1: 100674
+    second: Road Arrow007
+  - first:
+      1: 100676
+    second: Road Arrow009
+  - first:
+      1: 100678
+    second: Road Arrow010
+  - first:
+      1: 100680
+    second: Road Arrow012
+  - first:
+      1: 100682
+    second: Road Arrow013
+  - first:
+      1: 100684
+    second: snow rock b001
+  - first:
+      1: 100686
+    second: snow rock b002
+  - first:
+      1: 100688
+    second: snow rock b015
+  - first:
+      1: 100690
+    second: snow rock b022
+  - first:
+      1: 100692
+    second: snow rock b024
+  - first:
+      1: 100694
+    second: snow rock b027
+  - first:
+      1: 100696
+    second: snow rock b028
+  - first:
+      1: 100698
+    second: snow rock b036
+  - first:
+      1: 100700
+    second: snow rock b037
+  - first:
+      1: 100702
+    second: snow rock b038
+  - first:
+      1: 100704
+    second: snow rock b039
+  - first:
+      1: 100706
+    second: snow rock b040
+  - first:
+      1: 100708
+    second: snow rock b041
+  - first:
+      1: 100710
+    second: snow rock b042
+  - first:
+      1: 100712
+    second: snow rock b043
+  - first:
+      1: 100714
+    second: snow rock b044
+  - first:
+      1: 100716
+    second: Structure A
+  - first:
+      1: 100718
+    second: Structure A001
+  - first:
+      1: 100720
+    second: Structure A002
+  - first:
+      1: 100722
+    second: Structure A003
+  - first:
+      1: 100724
+    second: Structure B
+  - first:
+      1: 100726
+    second: Structure B001
+  - first:
+      1: 100728
+    second: Structure C
+  - first:
+      1: 100730
+    second: Structure D
+  - first:
+      1: 100732
+    second: Structure E
+  - first:
+      1: 100734
+    second: Tent
+  - first:
+      1: 100736
+    second: Tent002
+  - first:
+      1: 100738
+    second: Tent003
+  - first:
+      1: 100740
+    second: Terrain
+  - first:
+      1: 100742
+    second: terrain_surface
+  - first:
+      1: 100744
+    second: //RootNode
+  - first:
+      1: 100746
+    second: Traffic Car 006
+  - first:
+      1: 100748
+    second: Traffic Car 007
+  - first:
+      1: 100750
+    second: Traffic Car 008
+  - first:
+      1: 100752
+    second: Traffic Car 009
+  - first:
+      1: 100754
+    second: Traffic Car 010
+  - first:
+      1: 100756
+    second: Traffic Car 011
+  - first:
+      1: 100758
+    second: Traffic Car 02
+  - first:
+      1: 100760
+    second: Traffic Car 03
+  - first:
+      1: 100762
+    second: Traffic Car 04
+  - first:
+      1: 100764
+    second: Traffic Car 05
+  - first:
+      1: 100766
+    second: White_tyre_steak
+  - first:
+      1: 100768
+    second: White_tyre_steak001
+  - first:
+      1: 100770
+    second: White_tyre_steak002
+  - first:
+      1: 100772
+    second: White_tyre_steak003
+  - first:
+      1: 100774
+    second: White_tyre_steak004
+  - first:
+      1: 100776
+    second: White_tyre_steak005
+  - first:
+      1: 100778
+    second: White_tyre_steak006
+  - first:
+      1: 100780
+    second: White_tyre_steak007
+  - first:
+      1: 100782
+    second: White_tyre_steak008
+  - first:
+      1: 100784
+    second: White_tyre_steak009
+  - first:
+      1: 100786
+    second: White_tyre_steak010
+  - first:
+      1: 100788
+    second: White_tyre_steak011
+  - first:
+      1: 100790
+    second: White_tyre_steak012
+  - first:
+      1: 100792
+    second: White_tyre_steak013
+  - first:
+      4: 400000
+    second: Banner A
+  - first:
+      4: 400002
+    second: Banner A001
+  - first:
+      4: 400004
+    second: Banner A002
+  - first:
+      4: 400006
+    second: Banner A003
+  - first:
+      4: 400008
+    second: Banner A004
+  - first:
+      4: 400010
+    second: Banner A005
+  - first:
+      4: 400012
+    second: Banner A006
+  - first:
+      4: 400014
+    second: Banner A007
+  - first:
+      4: 400016
+    second: Banner A008
+  - first:
+      4: 400018
+    second: Bouy
+  - first:
+      4: 400020
+    second: Bouy001
+  - first:
+      4: 400022
+    second: Bouy002
+  - first:
+      4: 400024
+    second: Bouy003
+  - first:
+      4: 400026
+    second: Bouy004
+  - first:
+      4: 400028
+    second: Bouy005
+  - first:
+      4: 400030
+    second: Bouy006
+  - first:
+      4: 400032
+    second: Box001
+  - first:
+      4: 400034
+    second: Box002
+  - first:
+      4: 400036
+    second: Box003
+  - first:
+      4: 400038
+    second: Bridge KL
+  - first:
+      4: 400040
+    second: Bridge pillar A
+  - first:
+      4: 400042
+    second: Bridge pillar B
+  - first:
+      4: 400044
+    second: Flash Light
+  - first:
+      4: 400046
+    second: Flash Light001
+  - first:
+      4: 400048
+    second: Flash Light002
+  - first:
+      4: 400050
+    second: Flash Light003
+  - first:
+      4: 400052
+    second: Flash Light004
+  - first:
+      4: 400054
+    second: Flash Light005
+  - first:
+      4: 400056
+    second: Flash Light006
+  - first:
+      4: 400058
+    second: Ground Light
+  - first:
+      4: 400060
+    second: Ground Light001
+  - first:
+      4: 400062
+    second: Ground Light002
+  - first:
+      4: 400064
+    second: Ground Light003
+  - first:
+      4: 400066
+    second: Ground Light004
+  - first:
+      4: 400068
+    second: Ground Light005
+  - first:
+      4: 400070
+    second: Ground Light006
+  - first:
+      4: 400072
+    second: Ground Light007
+  - first:
+      4: 400074
+    second: Ground Light008
+  - first:
+      4: 400076
+    second: Ground Light009
+  - first:
+      4: 400078
+    second: Ground Light010
+  - first:
+      4: 400080
+    second: Ground Light011
+  - first:
+      4: 400082
+    second: Ground Light012
+  - first:
+      4: 400084
+    second: Ground Light013
+  - first:
+      4: 400086
+    second: Ground Light014
+  - first:
+      4: 400088
+    second: Ground Light015
+  - first:
+      4: 400090
+    second: Ground Light016
+  - first:
+      4: 400092
+    second: Ground Light017
+  - first:
+      4: 400094
+    second: Ground Light018
+  - first:
+      4: 400096
+    second: Ground Light019
+  - first:
+      4: 400098
+    second: Ground Light020
+  - first:
+      4: 400100
+    second: Ground Light021
+  - first:
+      4: 400102
+    second: Ground Light022
+  - first:
+      4: 400104
+    second: Ground Light023
+  - first:
+      4: 400106
+    second: Ground Light024
+  - first:
+      4: 400108
+    second: Ground Light025
+  - first:
+      4: 400110
+    second: Ground Light026
+  - first:
+      4: 400112
+    second: Ground Light027
+  - first:
+      4: 400114
+    second: Ground Light028
+  - first:
+      4: 400116
+    second: Ground Light029
+  - first:
+      4: 400118
+    second: Ground Light030
+  - first:
+      4: 400120
+    second: Ground Light031
+  - first:
+      4: 400122
+    second: Ground Light032
+  - first:
+      4: 400124
+    second: Ground Light033
+  - first:
+      4: 400126
+    second: Ground Light034
+  - first:
+      4: 400128
+    second: Ground Light035
+  - first:
+      4: 400130
+    second: Ground Light036
+  - first:
+      4: 400132
+    second: Ground Light037
+  - first:
+      4: 400134
+    second: Ground Light038
+  - first:
+      4: 400136
+    second: Ground Light039
+  - first:
+      4: 400138
+    second: Ground Light040
+  - first:
+      4: 400140
+    second: Ground Light041
+  - first:
+      4: 400142
+    second: Ground Light042
+  - first:
+      4: 400144
+    second: Ground Light043
+  - first:
+      4: 400146
+    second: Ground Light044
+  - first:
+      4: 400148
+    second: Ground Light045
+  - first:
+      4: 400150
+    second: Ground Light046
+  - first:
+      4: 400152
+    second: Ground Light047
+  - first:
+      4: 400154
+    second: Ground Light048
+  - first:
+      4: 400156
+    second: Ground Light049
+  - first:
+      4: 400158
+    second: Ground Light050
+  - first:
+      4: 400160
+    second: Ground Light051
+  - first:
+      4: 400162
+    second: Ground Light052
+  - first:
+      4: 400164
+    second: Ground Light053
+  - first:
+      4: 400166
+    second: Ground Light054
+  - first:
+      4: 400168
+    second: Ground Light055
+  - first:
+      4: 400170
+    second: Ground Light056
+  - first:
+      4: 400172
+    second: Ground Light057
+  - first:
+      4: 400174
+    second: Ground Light058
+  - first:
+      4: 400176
+    second: Ground Light059
+  - first:
+      4: 400178
+    second: Ground Light060
+  - first:
+      4: 400180
+    second: Ground Light061
+  - first:
+      4: 400182
+    second: Ground Light062
+  - first:
+      4: 400184
+    second: Ground Light063
+  - first:
+      4: 400186
+    second: Ground Light064
+  - first:
+      4: 400188
+    second: Ground Light065
+  - first:
+      4: 400190
+    second: Ground Light066
+  - first:
+      4: 400192
+    second: Ground Light067
+  - first:
+      4: 400194
+    second: Ground Light068
+  - first:
+      4: 400196
+    second: Ground Light069
+  - first:
+      4: 400198
+    second: Ground Light070
+  - first:
+      4: 400200
+    second: Ground Light071
+  - first:
+      4: 400202
+    second: Ground Light072
+  - first:
+      4: 400204
+    second: Ground Light073
+  - first:
+      4: 400206
+    second: Ground Light074
+  - first:
+      4: 400208
+    second: Ground Light075
+  - first:
+      4: 400210
+    second: Ground Light076
+  - first:
+      4: 400212
+    second: Ground Light077
+  - first:
+      4: 400214
+    second: Ground Light078
+  - first:
+      4: 400216
+    second: low
+  - first:
+      4: 400218
+    second: low001
+  - first:
+      4: 400220
+    second: low002
+  - first:
+      4: 400222
+    second: low003
+  - first:
+      4: 400224
+    second: low016
+  - first:
+      4: 400226
+    second: low019
+  - first:
+      4: 400228
+    second: low020
+  - first:
+      4: 400230
+    second: low021
+  - first:
+      4: 400232
+    second: low022
+  - first:
+      4: 400234
+    second: low023
+  - first:
+      4: 400236
+    second: low024
+  - first:
+      4: 400238
+    second: low025
+  - first:
+      4: 400240
+    second: low026
+  - first:
+      4: 400242
+    second: low027
+  - first:
+      4: 400244
+    second: low028
+  - first:
+      4: 400246
+    second: low029
+  - first:
+      4: 400248
+    second: low030
+  - first:
+      4: 400250
+    second: low031
+  - first:
+      4: 400252
+    second: low032
+  - first:
+      4: 400254
+    second: low033
+  - first:
+      4: 400256
+    second: low034
+  - first:
+      4: 400258
+    second: low035
+  - first:
+      4: 400260
+    second: low036
+  - first:
+      4: 400262
+    second: low037
+  - first:
+      4: 400264
+    second: low038
+  - first:
+      4: 400266
+    second: low039
+  - first:
+      4: 400268
+    second: low040
+  - first:
+      4: 400270
+    second: low041
+  - first:
+      4: 400272
+    second: low042
+  - first:
+      4: 400274
+    second: low043
+  - first:
+      4: 400276
+    second: low044
+  - first:
+      4: 400278
+    second: low045
+  - first:
+      4: 400280
+    second: low046
+  - first:
+      4: 400282
+    second: low047
+  - first:
+      4: 400284
+    second: low048
+  - first:
+      4: 400286
+    second: low049
+  - first:
+      4: 400288
+    second: low050
+  - first:
+      4: 400290
+    second: low051
+  - first:
+      4: 400292
+    second: low052
+  - first:
+      4: 400294
+    second: low053
+  - first:
+      4: 400296
+    second: low054
+  - first:
+      4: 400298
+    second: low055
+  - first:
+      4: 400300
+    second: low056
+  - first:
+      4: 400302
+    second: low057
+  - first:
+      4: 400304
+    second: low058
+  - first:
+      4: 400306
+    second: low059
+  - first:
+      4: 400308
+    second: low060
+  - first:
+      4: 400310
+    second: low061
+  - first:
+      4: 400312
+    second: low062
+  - first:
+      4: 400314
+    second: low063
+  - first:
+      4: 400316
+    second: Object001
+  - first:
+      4: 400318
+    second: Object002
+  - first:
+      4: 400320
+    second: Object003
+  - first:
+      4: 400322
+    second: Object004
+  - first:
+      4: 400324
+    second: Object005
+  - first:
+      4: 400326
+    second: Object006
+  - first:
+      4: 400328
+    second: Object007
+  - first:
+      4: 400330
+    second: Object008
+  - first:
+      4: 400332
+    second: Object009
+  - first:
+      4: 400334
+    second: Object010
+  - first:
+      4: 400336
+    second: Object011
+  - first:
+      4: 400338
+    second: Object047
+  - first:
+      4: 400340
+    second: Object048
+  - first:
+      4: 400342
+    second: Object049
+  - first:
+      4: 400344
+    second: Object050
+  - first:
+      4: 400346
+    second: Object051
+  - first:
+      4: 400348
+    second: Object052
+  - first:
+      4: 400350
+    second: Object053
+  - first:
+      4: 400352
+    second: Object054
+  - first:
+      4: 400354
+    second: Object055
+  - first:
+      4: 400356
+    second: Object056
+  - first:
+      4: 400358
+    second: Object057
+  - first:
+      4: 400360
+    second: Object058
+  - first:
+      4: 400362
+    second: Object059
+  - first:
+      4: 400364
+    second: Object060
+  - first:
+      4: 400366
+    second: Object061
+  - first:
+      4: 400368
+    second: Object062
+  - first:
+      4: 400370
+    second: Object063
+  - first:
+      4: 400372
+    second: Object064
+  - first:
+      4: 400374
+    second: Object065
+  - first:
+      4: 400376
+    second: Object066
+  - first:
+      4: 400378
+    second: Object067
+  - first:
+      4: 400380
+    second: Object068
+  - first:
+      4: 400382
+    second: Object069
+  - first:
+      4: 400384
+    second: Object070
+  - first:
+      4: 400386
+    second: Object071
+  - first:
+      4: 400388
+    second: Object072
+  - first:
+      4: 400390
+    second: Object073
+  - first:
+      4: 400392
+    second: Object074
+  - first:
+      4: 400394
+    second: Object075
+  - first:
+      4: 400396
+    second: Object076
+  - first:
+      4: 400398
+    second: Object077
+  - first:
+      4: 400400
+    second: Object078
+  - first:
+      4: 400402
+    second: Object079
+  - first:
+      4: 400404
+    second: Object080
+  - first:
+      4: 400406
+    second: Object081
+  - first:
+      4: 400408
+    second: Object082
+  - first:
+      4: 400410
+    second: Object083
+  - first:
+      4: 400412
+    second: Object084
+  - first:
+      4: 400414
+    second: Object085
+  - first:
+      4: 400416
+    second: Object086
+  - first:
+      4: 400418
+    second: Object087
+  - first:
+      4: 400420
+    second: Object088
+  - first:
+      4: 400422
+    second: Object089
+  - first:
+      4: 400424
+    second: Object090
+  - first:
+      4: 400426
+    second: Object091
+  - first:
+      4: 400428
+    second: Object092
+  - first:
+      4: 400430
+    second: Object093
+  - first:
+      4: 400432
+    second: Object094
+  - first:
+      4: 400434
+    second: Object095
+  - first:
+      4: 400436
+    second: Object096
+  - first:
+      4: 400438
+    second: Object097
+  - first:
+      4: 400440
+    second: Object098
+  - first:
+      4: 400442
+    second: Object099
+  - first:
+      4: 400444
+    second: Object100
+  - first:
+      4: 400446
+    second: Object101
+  - first:
+      4: 400448
+    second: Object102
+  - first:
+      4: 400450
+    second: Object103
+  - first:
+      4: 400452
+    second: Object104
+  - first:
+      4: 400454
+    second: Object105
+  - first:
+      4: 400456
+    second: Object106
+  - first:
+      4: 400458
+    second: Object115
+  - first:
+      4: 400460
+    second: Object116
+  - first:
+      4: 400462
+    second: Object117
+  - first:
+      4: 400464
+    second: Object118
+  - first:
+      4: 400466
+    second: Object119
+  - first:
+      4: 400468
+    second: Object120
+  - first:
+      4: 400470
+    second: Object121
+  - first:
+      4: 400472
+    second: Object122
+  - first:
+      4: 400474
+    second: Object123
+  - first:
+      4: 400476
+    second: Object124
+  - first:
+      4: 400478
+    second: Object125
+  - first:
+      4: 400480
+    second: Object126
+  - first:
+      4: 400482
+    second: Object127
+  - first:
+      4: 400484
+    second: Object128
+  - first:
+      4: 400486
+    second: Object129
+  - first:
+      4: 400488
+    second: Object130
+  - first:
+      4: 400490
+    second: Object131
+  - first:
+      4: 400492
+    second: Object132
+  - first:
+      4: 400494
+    second: Object133
+  - first:
+      4: 400496
+    second: Object134
+  - first:
+      4: 400498
+    second: Object135
+  - first:
+      4: 400500
+    second: Object136
+  - first:
+      4: 400502
+    second: Object137
+  - first:
+      4: 400504
+    second: Object138
+  - first:
+      4: 400506
+    second: Object139
+  - first:
+      4: 400508
+    second: Object140
+  - first:
+      4: 400510
+    second: Object141
+  - first:
+      4: 400512
+    second: Object142
+  - first:
+      4: 400514
+    second: Object143
+  - first:
+      4: 400516
+    second: Object144
+  - first:
+      4: 400518
+    second: Object145
+  - first:
+      4: 400520
+    second: Object146
+  - first:
+      4: 400522
+    second: Object147
+  - first:
+      4: 400524
+    second: Object148
+  - first:
+      4: 400526
+    second: Object149
+  - first:
+      4: 400528
+    second: Object150
+  - first:
+      4: 400530
+    second: Object151
+  - first:
+      4: 400532
+    second: Object152
+  - first:
+      4: 400534
+    second: Object153
+  - first:
+      4: 400536
+    second: Object154
+  - first:
+      4: 400538
+    second: Object155
+  - first:
+      4: 400540
+    second: Object156
+  - first:
+      4: 400542
+    second: Object157
+  - first:
+      4: 400544
+    second: Object158
+  - first:
+      4: 400546
+    second: Object159
+  - first:
+      4: 400548
+    second: Object160
+  - first:
+      4: 400550
+    second: Object161
+  - first:
+      4: 400552
+    second: Object162
+  - first:
+      4: 400554
+    second: Object163
+  - first:
+      4: 400556
+    second: Object164
+  - first:
+      4: 400558
+    second: Object165
+  - first:
+      4: 400560
+    second: Object166
+  - first:
+      4: 400562
+    second: Object167
+  - first:
+      4: 400564
+    second: Object168
+  - first:
+      4: 400566
+    second: Object169
+  - first:
+      4: 400568
+    second: Object170
+  - first:
+      4: 400570
+    second: Object171
+  - first:
+      4: 400572
+    second: Object172
+  - first:
+      4: 400574
+    second: Object173
+  - first:
+      4: 400576
+    second: Object174
+  - first:
+      4: 400578
+    second: Object175
+  - first:
+      4: 400580
+    second: Object176
+  - first:
+      4: 400582
+    second: Object177
+  - first:
+      4: 400584
+    second: Object178
+  - first:
+      4: 400586
+    second: Object179
+  - first:
+      4: 400588
+    second: Object180
+  - first:
+      4: 400590
+    second: Object181
+  - first:
+      4: 400592
+    second: Object182
+  - first:
+      4: 400594
+    second: Object183
+  - first:
+      4: 400596
+    second: Object184
+  - first:
+      4: 400598
+    second: Object185
+  - first:
+      4: 400600
+    second: Object186
+  - first:
+      4: 400602
+    second: Object187
+  - first:
+      4: 400604
+    second: Object188
+  - first:
+      4: 400606
+    second: Object189
+  - first:
+      4: 400608
+    second: Object190
+  - first:
+      4: 400610
+    second: Object191
+  - first:
+      4: 400612
+    second: Object192
+  - first:
+      4: 400614
+    second: Object193
+  - first:
+      4: 400616
+    second: Object194
+  - first:
+      4: 400618
+    second: Object195
+  - first:
+      4: 400620
+    second: Object196
+  - first:
+      4: 400622
+    second: Object197
+  - first:
+      4: 400624
+    second: Object198
+  - first:
+      4: 400626
+    second: Object199
+  - first:
+      4: 400628
+    second: Racing Gate
+  - first:
+      4: 400630
+    second: Red_tire_steak
+  - first:
+      4: 400632
+    second: Red_tire_steak001
+  - first:
+      4: 400634
+    second: Red_tire_steak002
+  - first:
+      4: 400636
+    second: Red_tire_steak003
+  - first:
+      4: 400638
+    second: Red_tire_steak004
+  - first:
+      4: 400640
+    second: Red_tire_steak005
+  - first:
+      4: 400642
+    second: Red_tire_steak006
+  - first:
+      4: 400644
+    second: Red_tire_steak007
+  - first:
+      4: 400646
+    second: Red_tire_steak008
+  - first:
+      4: 400648
+    second: Red_tire_steak009
+  - first:
+      4: 400650
+    second: Red_tire_steak010
+  - first:
+      4: 400652
+    second: Red_tire_steak011
+  - first:
+      4: 400654
+    second: Red_tire_steak012
+  - first:
+      4: 400656
+    second: Red_tire_steak013
+  - first:
+      4: 400658
+    second: Road
+  - first:
+      4: 400660
+    second: Road Arrow
+  - first:
+      4: 400662
+    second: Road Arrow001
+  - first:
+      4: 400664
+    second: Road Arrow002
+  - first:
+      4: 400666
+    second: Road Arrow003
+  - first:
+      4: 400668
+    second: Road Arrow004
+  - first:
+      4: 400670
+    second: Road Arrow005
+  - first:
+      4: 400672
+    second: Road Arrow006
+  - first:
+      4: 400674
+    second: Road Arrow007
+  - first:
+      4: 400676
+    second: Road Arrow009
+  - first:
+      4: 400678
+    second: Road Arrow010
+  - first:
+      4: 400680
+    second: Road Arrow012
+  - first:
+      4: 400682
+    second: Road Arrow013
+  - first:
+      4: 400684
+    second: snow rock b001
+  - first:
+      4: 400686
+    second: snow rock b002
+  - first:
+      4: 400688
+    second: snow rock b015
+  - first:
+      4: 400690
+    second: snow rock b022
+  - first:
+      4: 400692
+    second: snow rock b024
+  - first:
+      4: 400694
+    second: snow rock b027
+  - first:
+      4: 400696
+    second: snow rock b028
+  - first:
+      4: 400698
+    second: snow rock b036
+  - first:
+      4: 400700
+    second: snow rock b037
+  - first:
+      4: 400702
+    second: snow rock b038
+  - first:
+      4: 400704
+    second: snow rock b039
+  - first:
+      4: 400706
+    second: snow rock b040
+  - first:
+      4: 400708
+    second: snow rock b041
+  - first:
+      4: 400710
+    second: snow rock b042
+  - first:
+      4: 400712
+    second: snow rock b043
+  - first:
+      4: 400714
+    second: snow rock b044
+  - first:
+      4: 400716
+    second: Structure A
+  - first:
+      4: 400718
+    second: Structure A001
+  - first:
+      4: 400720
+    second: Structure A002
+  - first:
+      4: 400722
+    second: Structure A003
+  - first:
+      4: 400724
+    second: Structure B
+  - first:
+      4: 400726
+    second: Structure B001
+  - first:
+      4: 400728
+    second: Structure C
+  - first:
+      4: 400730
+    second: Structure D
+  - first:
+      4: 400732
+    second: Structure E
+  - first:
+      4: 400734
+    second: Tent
+  - first:
+      4: 400736
+    second: Tent002
+  - first:
+      4: 400738
+    second: Tent003
+  - first:
+      4: 400740
+    second: Terrain
+  - first:
+      4: 400742
+    second: terrain_surface
+  - first:
+      4: 400744
+    second: //RootNode
+  - first:
+      4: 400746
+    second: Traffic Car 006
+  - first:
+      4: 400748
+    second: Traffic Car 007
+  - first:
+      4: 400750
+    second: Traffic Car 008
+  - first:
+      4: 400752
+    second: Traffic Car 009
+  - first:
+      4: 400754
+    second: Traffic Car 010
+  - first:
+      4: 400756
+    second: Traffic Car 011
+  - first:
+      4: 400758
+    second: Traffic Car 02
+  - first:
+      4: 400760
+    second: Traffic Car 03
+  - first:
+      4: 400762
+    second: Traffic Car 04
+  - first:
+      4: 400764
+    second: Traffic Car 05
+  - first:
+      4: 400766
+    second: White_tyre_steak
+  - first:
+      4: 400768
+    second: White_tyre_steak001
+  - first:
+      4: 400770
+    second: White_tyre_steak002
+  - first:
+      4: 400772
+    second: White_tyre_steak003
+  - first:
+      4: 400774
+    second: White_tyre_steak004
+  - first:
+      4: 400776
+    second: White_tyre_steak005
+  - first:
+      4: 400778
+    second: White_tyre_steak006
+  - first:
+      4: 400780
+    second: White_tyre_steak007
+  - first:
+      4: 400782
+    second: White_tyre_steak008
+  - first:
+      4: 400784
+    second: White_tyre_steak009
+  - first:
+      4: 400786
+    second: White_tyre_steak010
+  - first:
+      4: 400788
+    second: White_tyre_steak011
+  - first:
+      4: 400790
+    second: White_tyre_steak012
+  - first:
+      4: 400792
+    second: White_tyre_steak013
+  - first:
+      23: 2300000
+    second: Banner A
+  - first:
+      23: 2300002
+    second: Banner A001
+  - first:
+      23: 2300004
+    second: Banner A002
+  - first:
+      23: 2300006
+    second: Banner A003
+  - first:
+      23: 2300008
+    second: Banner A004
+  - first:
+      23: 2300010
+    second: Banner A005
+  - first:
+      23: 2300012
+    second: Banner A006
+  - first:
+      23: 2300014
+    second: Banner A007
+  - first:
+      23: 2300016
+    second: Banner A008
+  - first:
+      23: 2300018
+    second: Bouy
+  - first:
+      23: 2300020
+    second: Bouy001
+  - first:
+      23: 2300022
+    second: Bouy002
+  - first:
+      23: 2300024
+    second: Bouy003
+  - first:
+      23: 2300026
+    second: Bouy004
+  - first:
+      23: 2300028
+    second: Bouy005
+  - first:
+      23: 2300030
+    second: Bouy006
+  - first:
+      23: 2300032
+    second: Box003
+  - first:
+      23: 2300034
+    second: Bridge KL
+  - first:
+      23: 2300036
+    second: Bridge pillar A
+  - first:
+      23: 2300038
+    second: Bridge pillar B
+  - first:
+      23: 2300040
+    second: Flash Light
+  - first:
+      23: 2300042
+    second: Flash Light001
+  - first:
+      23: 2300044
+    second: Flash Light002
+  - first:
+      23: 2300046
+    second: Flash Light003
+  - first:
+      23: 2300048
+    second: Flash Light004
+  - first:
+      23: 2300050
+    second: Flash Light005
+  - first:
+      23: 2300052
+    second: Flash Light006
+  - first:
+      23: 2300054
+    second: Ground Light
+  - first:
+      23: 2300056
+    second: Ground Light001
+  - first:
+      23: 2300058
+    second: Ground Light002
+  - first:
+      23: 2300060
+    second: Ground Light003
+  - first:
+      23: 2300062
+    second: Ground Light004
+  - first:
+      23: 2300064
+    second: Ground Light005
+  - first:
+      23: 2300066
+    second: Ground Light006
+  - first:
+      23: 2300068
+    second: Ground Light007
+  - first:
+      23: 2300070
+    second: Ground Light008
+  - first:
+      23: 2300072
+    second: Ground Light009
+  - first:
+      23: 2300074
+    second: Ground Light010
+  - first:
+      23: 2300076
+    second: Ground Light011
+  - first:
+      23: 2300078
+    second: Ground Light012
+  - first:
+      23: 2300080
+    second: Ground Light013
+  - first:
+      23: 2300082
+    second: Ground Light014
+  - first:
+      23: 2300084
+    second: Ground Light015
+  - first:
+      23: 2300086
+    second: Ground Light016
+  - first:
+      23: 2300088
+    second: Ground Light017
+  - first:
+      23: 2300090
+    second: Ground Light018
+  - first:
+      23: 2300092
+    second: Ground Light019
+  - first:
+      23: 2300094
+    second: Ground Light020
+  - first:
+      23: 2300096
+    second: Ground Light021
+  - first:
+      23: 2300098
+    second: Ground Light022
+  - first:
+      23: 2300100
+    second: Ground Light023
+  - first:
+      23: 2300102
+    second: Ground Light024
+  - first:
+      23: 2300104
+    second: Ground Light025
+  - first:
+      23: 2300106
+    second: Ground Light026
+  - first:
+      23: 2300108
+    second: Ground Light027
+  - first:
+      23: 2300110
+    second: Ground Light028
+  - first:
+      23: 2300112
+    second: Ground Light029
+  - first:
+      23: 2300114
+    second: Ground Light030
+  - first:
+      23: 2300116
+    second: Ground Light031
+  - first:
+      23: 2300118
+    second: Ground Light032
+  - first:
+      23: 2300120
+    second: Ground Light033
+  - first:
+      23: 2300122
+    second: Ground Light034
+  - first:
+      23: 2300124
+    second: Ground Light035
+  - first:
+      23: 2300126
+    second: Ground Light036
+  - first:
+      23: 2300128
+    second: Ground Light037
+  - first:
+      23: 2300130
+    second: Ground Light038
+  - first:
+      23: 2300132
+    second: Ground Light039
+  - first:
+      23: 2300134
+    second: Ground Light040
+  - first:
+      23: 2300136
+    second: Ground Light041
+  - first:
+      23: 2300138
+    second: Ground Light042
+  - first:
+      23: 2300140
+    second: Ground Light043
+  - first:
+      23: 2300142
+    second: Ground Light044
+  - first:
+      23: 2300144
+    second: Ground Light045
+  - first:
+      23: 2300146
+    second: Ground Light046
+  - first:
+      23: 2300148
+    second: Ground Light047
+  - first:
+      23: 2300150
+    second: Ground Light048
+  - first:
+      23: 2300152
+    second: Ground Light049
+  - first:
+      23: 2300154
+    second: Ground Light050
+  - first:
+      23: 2300156
+    second: Ground Light051
+  - first:
+      23: 2300158
+    second: Ground Light052
+  - first:
+      23: 2300160
+    second: Ground Light053
+  - first:
+      23: 2300162
+    second: Ground Light054
+  - first:
+      23: 2300164
+    second: Ground Light055
+  - first:
+      23: 2300166
+    second: Ground Light056
+  - first:
+      23: 2300168
+    second: Ground Light057
+  - first:
+      23: 2300170
+    second: Ground Light058
+  - first:
+      23: 2300172
+    second: Ground Light059
+  - first:
+      23: 2300174
+    second: Ground Light060
+  - first:
+      23: 2300176
+    second: Ground Light061
+  - first:
+      23: 2300178
+    second: Ground Light062
+  - first:
+      23: 2300180
+    second: Ground Light063
+  - first:
+      23: 2300182
+    second: Ground Light064
+  - first:
+      23: 2300184
+    second: Ground Light065
+  - first:
+      23: 2300186
+    second: Ground Light066
+  - first:
+      23: 2300188
+    second: Ground Light067
+  - first:
+      23: 2300190
+    second: Ground Light068
+  - first:
+      23: 2300192
+    second: Ground Light069
+  - first:
+      23: 2300194
+    second: Ground Light070
+  - first:
+      23: 2300196
+    second: Ground Light071
+  - first:
+      23: 2300198
+    second: Ground Light072
+  - first:
+      23: 2300200
+    second: Ground Light073
+  - first:
+      23: 2300202
+    second: Ground Light074
+  - first:
+      23: 2300204
+    second: Ground Light075
+  - first:
+      23: 2300206
+    second: Ground Light076
+  - first:
+      23: 2300208
+    second: Ground Light077
+  - first:
+      23: 2300210
+    second: Ground Light078
+  - first:
+      23: 2300212
+    second: low
+  - first:
+      23: 2300214
+    second: low001
+  - first:
+      23: 2300216
+    second: low002
+  - first:
+      23: 2300218
+    second: low003
+  - first:
+      23: 2300220
+    second: low016
+  - first:
+      23: 2300222
+    second: low019
+  - first:
+      23: 2300224
+    second: low020
+  - first:
+      23: 2300226
+    second: low021
+  - first:
+      23: 2300228
+    second: low022
+  - first:
+      23: 2300230
+    second: low023
+  - first:
+      23: 2300232
+    second: low024
+  - first:
+      23: 2300234
+    second: low025
+  - first:
+      23: 2300236
+    second: low026
+  - first:
+      23: 2300238
+    second: low027
+  - first:
+      23: 2300240
+    second: low028
+  - first:
+      23: 2300242
+    second: low029
+  - first:
+      23: 2300244
+    second: low030
+  - first:
+      23: 2300246
+    second: low031
+  - first:
+      23: 2300248
+    second: low032
+  - first:
+      23: 2300250
+    second: low033
+  - first:
+      23: 2300252
+    second: low034
+  - first:
+      23: 2300254
+    second: low035
+  - first:
+      23: 2300256
+    second: low036
+  - first:
+      23: 2300258
+    second: low037
+  - first:
+      23: 2300260
+    second: low038
+  - first:
+      23: 2300262
+    second: low039
+  - first:
+      23: 2300264
+    second: low040
+  - first:
+      23: 2300266
+    second: low041
+  - first:
+      23: 2300268
+    second: low042
+  - first:
+      23: 2300270
+    second: low043
+  - first:
+      23: 2300272
+    second: low044
+  - first:
+      23: 2300274
+    second: low045
+  - first:
+      23: 2300276
+    second: low046
+  - first:
+      23: 2300278
+    second: low047
+  - first:
+      23: 2300280
+    second: low048
+  - first:
+      23: 2300282
+    second: low049
+  - first:
+      23: 2300284
+    second: low050
+  - first:
+      23: 2300286
+    second: low051
+  - first:
+      23: 2300288
+    second: low052
+  - first:
+      23: 2300290
+    second: low053
+  - first:
+      23: 2300292
+    second: low054
+  - first:
+      23: 2300294
+    second: low055
+  - first:
+      23: 2300296
+    second: low056
+  - first:
+      23: 2300298
+    second: low057
+  - first:
+      23: 2300300
+    second: low058
+  - first:
+      23: 2300302
+    second: low059
+  - first:
+      23: 2300304
+    second: low060
+  - first:
+      23: 2300306
+    second: low061
+  - first:
+      23: 2300308
+    second: low062
+  - first:
+      23: 2300310
+    second: low063
+  - first:
+      23: 2300312
+    second: Object002
+  - first:
+      23: 2300314
+    second: Object003
+  - first:
+      23: 2300316
+    second: Object004
+  - first:
+      23: 2300318
+    second: Object005
+  - first:
+      23: 2300320
+    second: Object006
+  - first:
+      23: 2300322
+    second: Object007
+  - first:
+      23: 2300324
+    second: Object008
+  - first:
+      23: 2300326
+    second: Object009
+  - first:
+      23: 2300328
+    second: Object010
+  - first:
+      23: 2300330
+    second: Object011
+  - first:
+      23: 2300332
+    second: Object047
+  - first:
+      23: 2300334
+    second: Object048
+  - first:
+      23: 2300336
+    second: Object049
+  - first:
+      23: 2300338
+    second: Object050
+  - first:
+      23: 2300340
+    second: Object051
+  - first:
+      23: 2300342
+    second: Object052
+  - first:
+      23: 2300344
+    second: Object053
+  - first:
+      23: 2300346
+    second: Object054
+  - first:
+      23: 2300348
+    second: Object055
+  - first:
+      23: 2300350
+    second: Object056
+  - first:
+      23: 2300352
+    second: Object057
+  - first:
+      23: 2300354
+    second: Object058
+  - first:
+      23: 2300356
+    second: Object059
+  - first:
+      23: 2300358
+    second: Object060
+  - first:
+      23: 2300360
+    second: Object061
+  - first:
+      23: 2300362
+    second: Object062
+  - first:
+      23: 2300364
+    second: Object063
+  - first:
+      23: 2300366
+    second: Object064
+  - first:
+      23: 2300368
+    second: Object065
+  - first:
+      23: 2300370
+    second: Object066
+  - first:
+      23: 2300372
+    second: Object067
+  - first:
+      23: 2300374
+    second: Object068
+  - first:
+      23: 2300376
+    second: Object069
+  - first:
+      23: 2300378
+    second: Object070
+  - first:
+      23: 2300380
+    second: Object071
+  - first:
+      23: 2300382
+    second: Object072
+  - first:
+      23: 2300384
+    second: Object073
+  - first:
+      23: 2300386
+    second: Object074
+  - first:
+      23: 2300388
+    second: Object075
+  - first:
+      23: 2300390
+    second: Object076
+  - first:
+      23: 2300392
+    second: Object077
+  - first:
+      23: 2300394
+    second: Object078
+  - first:
+      23: 2300396
+    second: Object079
+  - first:
+      23: 2300398
+    second: Object080
+  - first:
+      23: 2300400
+    second: Object081
+  - first:
+      23: 2300402
+    second: Object082
+  - first:
+      23: 2300404
+    second: Object083
+  - first:
+      23: 2300406
+    second: Object084
+  - first:
+      23: 2300408
+    second: Object085
+  - first:
+      23: 2300410
+    second: Object086
+  - first:
+      23: 2300412
+    second: Object087
+  - first:
+      23: 2300414
+    second: Object088
+  - first:
+      23: 2300416
+    second: Object089
+  - first:
+      23: 2300418
+    second: Object090
+  - first:
+      23: 2300420
+    second: Object091
+  - first:
+      23: 2300422
+    second: Object092
+  - first:
+      23: 2300424
+    second: Object093
+  - first:
+      23: 2300426
+    second: Object094
+  - first:
+      23: 2300428
+    second: Object095
+  - first:
+      23: 2300430
+    second: Object096
+  - first:
+      23: 2300432
+    second: Object097
+  - first:
+      23: 2300434
+    second: Object098
+  - first:
+      23: 2300436
+    second: Object099
+  - first:
+      23: 2300438
+    second: Object100
+  - first:
+      23: 2300440
+    second: Object101
+  - first:
+      23: 2300442
+    second: Object102
+  - first:
+      23: 2300444
+    second: Object103
+  - first:
+      23: 2300446
+    second: Object104
+  - first:
+      23: 2300448
+    second: Object105
+  - first:
+      23: 2300450
+    second: Object106
+  - first:
+      23: 2300452
+    second: Object115
+  - first:
+      23: 2300454
+    second: Object116
+  - first:
+      23: 2300456
+    second: Object117
+  - first:
+      23: 2300458
+    second: Object118
+  - first:
+      23: 2300460
+    second: Object119
+  - first:
+      23: 2300462
+    second: Object120
+  - first:
+      23: 2300464
+    second: Object121
+  - first:
+      23: 2300466
+    second: Object122
+  - first:
+      23: 2300468
+    second: Object123
+  - first:
+      23: 2300470
+    second: Object124
+  - first:
+      23: 2300472
+    second: Object125
+  - first:
+      23: 2300474
+    second: Object126
+  - first:
+      23: 2300476
+    second: Object127
+  - first:
+      23: 2300478
+    second: Object128
+  - first:
+      23: 2300480
+    second: Object129
+  - first:
+      23: 2300482
+    second: Object130
+  - first:
+      23: 2300484
+    second: Object131
+  - first:
+      23: 2300486
+    second: Object132
+  - first:
+      23: 2300488
+    second: Object133
+  - first:
+      23: 2300490
+    second: Object134
+  - first:
+      23: 2300492
+    second: Object135
+  - first:
+      23: 2300494
+    second: Object136
+  - first:
+      23: 2300496
+    second: Object137
+  - first:
+      23: 2300498
+    second: Object138
+  - first:
+      23: 2300500
+    second: Object139
+  - first:
+      23: 2300502
+    second: Object140
+  - first:
+      23: 2300504
+    second: Object141
+  - first:
+      23: 2300506
+    second: Object142
+  - first:
+      23: 2300508
+    second: Object143
+  - first:
+      23: 2300510
+    second: Object144
+  - first:
+      23: 2300512
+    second: Object145
+  - first:
+      23: 2300514
+    second: Object146
+  - first:
+      23: 2300516
+    second: Object147
+  - first:
+      23: 2300518
+    second: Object148
+  - first:
+      23: 2300520
+    second: Object149
+  - first:
+      23: 2300522
+    second: Object150
+  - first:
+      23: 2300524
+    second: Object151
+  - first:
+      23: 2300526
+    second: Object152
+  - first:
+      23: 2300528
+    second: Object153
+  - first:
+      23: 2300530
+    second: Object154
+  - first:
+      23: 2300532
+    second: Object155
+  - first:
+      23: 2300534
+    second: Object156
+  - first:
+      23: 2300536
+    second: Object157
+  - first:
+      23: 2300538
+    second: Object158
+  - first:
+      23: 2300540
+    second: Object159
+  - first:
+      23: 2300542
+    second: Object160
+  - first:
+      23: 2300544
+    second: Object161
+  - first:
+      23: 2300546
+    second: Object162
+  - first:
+      23: 2300548
+    second: Object163
+  - first:
+      23: 2300550
+    second: Object164
+  - first:
+      23: 2300552
+    second: Object165
+  - first:
+      23: 2300554
+    second: Object166
+  - first:
+      23: 2300556
+    second: Object167
+  - first:
+      23: 2300558
+    second: Object168
+  - first:
+      23: 2300560
+    second: Object169
+  - first:
+      23: 2300562
+    second: Object170
+  - first:
+      23: 2300564
+    second: Object171
+  - first:
+      23: 2300566
+    second: Object172
+  - first:
+      23: 2300568
+    second: Object173
+  - first:
+      23: 2300570
+    second: Object174
+  - first:
+      23: 2300572
+    second: Object175
+  - first:
+      23: 2300574
+    second: Object176
+  - first:
+      23: 2300576
+    second: Object177
+  - first:
+      23: 2300578
+    second: Object178
+  - first:
+      23: 2300580
+    second: Object179
+  - first:
+      23: 2300582
+    second: Object180
+  - first:
+      23: 2300584
+    second: Object181
+  - first:
+      23: 2300586
+    second: Object182
+  - first:
+      23: 2300588
+    second: Object183
+  - first:
+      23: 2300590
+    second: Object184
+  - first:
+      23: 2300592
+    second: Object185
+  - first:
+      23: 2300594
+    second: Object186
+  - first:
+      23: 2300596
+    second: Object187
+  - first:
+      23: 2300598
+    second: Object188
+  - first:
+      23: 2300600
+    second: Object189
+  - first:
+      23: 2300602
+    second: Object190
+  - first:
+      23: 2300604
+    second: Object191
+  - first:
+      23: 2300606
+    second: Object192
+  - first:
+      23: 2300608
+    second: Object193
+  - first:
+      23: 2300610
+    second: Object194
+  - first:
+      23: 2300612
+    second: Object195
+  - first:
+      23: 2300614
+    second: Object196
+  - first:
+      23: 2300616
+    second: Object197
+  - first:
+      23: 2300618
+    second: Object198
+  - first:
+      23: 2300620
+    second: Object199
+  - first:
+      23: 2300622
+    second: Racing Gate
+  - first:
+      23: 2300624
+    second: Red_tire_steak
+  - first:
+      23: 2300626
+    second: Red_tire_steak001
+  - first:
+      23: 2300628
+    second: Red_tire_steak002
+  - first:
+      23: 2300630
+    second: Red_tire_steak003
+  - first:
+      23: 2300632
+    second: Red_tire_steak004
+  - first:
+      23: 2300634
+    second: Red_tire_steak005
+  - first:
+      23: 2300636
+    second: Red_tire_steak006
+  - first:
+      23: 2300638
+    second: Red_tire_steak007
+  - first:
+      23: 2300640
+    second: Red_tire_steak008
+  - first:
+      23: 2300642
+    second: Red_tire_steak009
+  - first:
+      23: 2300644
+    second: Red_tire_steak010
+  - first:
+      23: 2300646
+    second: Red_tire_steak011
+  - first:
+      23: 2300648
+    second: Red_tire_steak012
+  - first:
+      23: 2300650
+    second: Red_tire_steak013
+  - first:
+      23: 2300652
+    second: Road
+  - first:
+      23: 2300654
+    second: Road Arrow
+  - first:
+      23: 2300656
+    second: Road Arrow001
+  - first:
+      23: 2300658
+    second: Road Arrow002
+  - first:
+      23: 2300660
+    second: Road Arrow003
+  - first:
+      23: 2300662
+    second: Road Arrow004
+  - first:
+      23: 2300664
+    second: Road Arrow005
+  - first:
+      23: 2300666
+    second: Road Arrow006
+  - first:
+      23: 2300668
+    second: Road Arrow007
+  - first:
+      23: 2300670
+    second: Road Arrow009
+  - first:
+      23: 2300672
+    second: Road Arrow010
+  - first:
+      23: 2300674
+    second: Road Arrow012
+  - first:
+      23: 2300676
+    second: Road Arrow013
+  - first:
+      23: 2300678
+    second: snow rock b001
+  - first:
+      23: 2300680
+    second: snow rock b002
+  - first:
+      23: 2300682
+    second: snow rock b015
+  - first:
+      23: 2300684
+    second: snow rock b022
+  - first:
+      23: 2300686
+    second: snow rock b024
+  - first:
+      23: 2300688
+    second: snow rock b027
+  - first:
+      23: 2300690
+    second: snow rock b028
+  - first:
+      23: 2300692
+    second: snow rock b036
+  - first:
+      23: 2300694
+    second: snow rock b037
+  - first:
+      23: 2300696
+    second: snow rock b038
+  - first:
+      23: 2300698
+    second: snow rock b039
+  - first:
+      23: 2300700
+    second: snow rock b040
+  - first:
+      23: 2300702
+    second: snow rock b041
+  - first:
+      23: 2300704
+    second: snow rock b042
+  - first:
+      23: 2300706
+    second: snow rock b043
+  - first:
+      23: 2300708
+    second: snow rock b044
+  - first:
+      23: 2300710
+    second: Structure A
+  - first:
+      23: 2300712
+    second: Structure A001
+  - first:
+      23: 2300714
+    second: Structure A002
+  - first:
+      23: 2300716
+    second: Structure A003
+  - first:
+      23: 2300718
+    second: Structure B
+  - first:
+      23: 2300720
+    second: Structure B001
+  - first:
+      23: 2300722
+    second: Structure C
+  - first:
+      23: 2300724
+    second: Structure D
+  - first:
+      23: 2300726
+    second: Structure E
+  - first:
+      23: 2300728
+    second: Tent
+  - first:
+      23: 2300730
+    second: Tent002
+  - first:
+      23: 2300732
+    second: Tent003
+  - first:
+      23: 2300734
+    second: Terrain
+  - first:
+      23: 2300736
+    second: Traffic Car 006
+  - first:
+      23: 2300738
+    second: Traffic Car 007
+  - first:
+      23: 2300740
+    second: Traffic Car 008
+  - first:
+      23: 2300742
+    second: Traffic Car 009
+  - first:
+      23: 2300744
+    second: Traffic Car 010
+  - first:
+      23: 2300746
+    second: Traffic Car 011
+  - first:
+      23: 2300748
+    second: Traffic Car 02
+  - first:
+      23: 2300750
+    second: Traffic Car 03
+  - first:
+      23: 2300752
+    second: Traffic Car 04
+  - first:
+      23: 2300754
+    second: Traffic Car 05
+  - first:
+      23: 2300756
+    second: White_tyre_steak
+  - first:
+      23: 2300758
+    second: White_tyre_steak001
+  - first:
+      23: 2300760
+    second: White_tyre_steak002
+  - first:
+      23: 2300762
+    second: White_tyre_steak003
+  - first:
+      23: 2300764
+    second: White_tyre_steak004
+  - first:
+      23: 2300766
+    second: White_tyre_steak005
+  - first:
+      23: 2300768
+    second: White_tyre_steak006
+  - first:
+      23: 2300770
+    second: White_tyre_steak007
+  - first:
+      23: 2300772
+    second: White_tyre_steak008
+  - first:
+      23: 2300774
+    second: White_tyre_steak009
+  - first:
+      23: 2300776
+    second: White_tyre_steak010
+  - first:
+      23: 2300778
+    second: White_tyre_steak011
+  - first:
+      23: 2300780
+    second: White_tyre_steak012
+  - first:
+      23: 2300782
+    second: White_tyre_steak013
+  - first:
+      33: 3300000
+    second: Banner A
+  - first:
+      33: 3300002
+    second: Banner A001
+  - first:
+      33: 3300004
+    second: Banner A002
+  - first:
+      33: 3300006
+    second: Banner A003
+  - first:
+      33: 3300008
+    second: Banner A004
+  - first:
+      33: 3300010
+    second: Banner A005
+  - first:
+      33: 3300012
+    second: Banner A006
+  - first:
+      33: 3300014
+    second: Banner A007
+  - first:
+      33: 3300016
+    second: Banner A008
+  - first:
+      33: 3300018
+    second: Bouy
+  - first:
+      33: 3300020
+    second: Bouy001
+  - first:
+      33: 3300022
+    second: Bouy002
+  - first:
+      33: 3300024
+    second: Bouy003
+  - first:
+      33: 3300026
+    second: Bouy004
+  - first:
+      33: 3300028
+    second: Bouy005
+  - first:
+      33: 3300030
+    second: Bouy006
+  - first:
+      33: 3300032
+    second: Box003
+  - first:
+      33: 3300034
+    second: Bridge KL
+  - first:
+      33: 3300036
+    second: Bridge pillar A
+  - first:
+      33: 3300038
+    second: Bridge pillar B
+  - first:
+      33: 3300040
+    second: Flash Light
+  - first:
+      33: 3300042
+    second: Flash Light001
+  - first:
+      33: 3300044
+    second: Flash Light002
+  - first:
+      33: 3300046
+    second: Flash Light003
+  - first:
+      33: 3300048
+    second: Flash Light004
+  - first:
+      33: 3300050
+    second: Flash Light005
+  - first:
+      33: 3300052
+    second: Flash Light006
+  - first:
+      33: 3300054
+    second: Ground Light
+  - first:
+      33: 3300056
+    second: Ground Light001
+  - first:
+      33: 3300058
+    second: Ground Light002
+  - first:
+      33: 3300060
+    second: Ground Light003
+  - first:
+      33: 3300062
+    second: Ground Light004
+  - first:
+      33: 3300064
+    second: Ground Light005
+  - first:
+      33: 3300066
+    second: Ground Light006
+  - first:
+      33: 3300068
+    second: Ground Light007
+  - first:
+      33: 3300070
+    second: Ground Light008
+  - first:
+      33: 3300072
+    second: Ground Light009
+  - first:
+      33: 3300074
+    second: Ground Light010
+  - first:
+      33: 3300076
+    second: Ground Light011
+  - first:
+      33: 3300078
+    second: Ground Light012
+  - first:
+      33: 3300080
+    second: Ground Light013
+  - first:
+      33: 3300082
+    second: Ground Light014
+  - first:
+      33: 3300084
+    second: Ground Light015
+  - first:
+      33: 3300086
+    second: Ground Light016
+  - first:
+      33: 3300088
+    second: Ground Light017
+  - first:
+      33: 3300090
+    second: Ground Light018
+  - first:
+      33: 3300092
+    second: Ground Light019
+  - first:
+      33: 3300094
+    second: Ground Light020
+  - first:
+      33: 3300096
+    second: Ground Light021
+  - first:
+      33: 3300098
+    second: Ground Light022
+  - first:
+      33: 3300100
+    second: Ground Light023
+  - first:
+      33: 3300102
+    second: Ground Light024
+  - first:
+      33: 3300104
+    second: Ground Light025
+  - first:
+      33: 3300106
+    second: Ground Light026
+  - first:
+      33: 3300108
+    second: Ground Light027
+  - first:
+      33: 3300110
+    second: Ground Light028
+  - first:
+      33: 3300112
+    second: Ground Light029
+  - first:
+      33: 3300114
+    second: Ground Light030
+  - first:
+      33: 3300116
+    second: Ground Light031
+  - first:
+      33: 3300118
+    second: Ground Light032
+  - first:
+      33: 3300120
+    second: Ground Light033
+  - first:
+      33: 3300122
+    second: Ground Light034
+  - first:
+      33: 3300124
+    second: Ground Light035
+  - first:
+      33: 3300126
+    second: Ground Light036
+  - first:
+      33: 3300128
+    second: Ground Light037
+  - first:
+      33: 3300130
+    second: Ground Light038
+  - first:
+      33: 3300132
+    second: Ground Light039
+  - first:
+      33: 3300134
+    second: Ground Light040
+  - first:
+      33: 3300136
+    second: Ground Light041
+  - first:
+      33: 3300138
+    second: Ground Light042
+  - first:
+      33: 3300140
+    second: Ground Light043
+  - first:
+      33: 3300142
+    second: Ground Light044
+  - first:
+      33: 3300144
+    second: Ground Light045
+  - first:
+      33: 3300146
+    second: Ground Light046
+  - first:
+      33: 3300148
+    second: Ground Light047
+  - first:
+      33: 3300150
+    second: Ground Light048
+  - first:
+      33: 3300152
+    second: Ground Light049
+  - first:
+      33: 3300154
+    second: Ground Light050
+  - first:
+      33: 3300156
+    second: Ground Light051
+  - first:
+      33: 3300158
+    second: Ground Light052
+  - first:
+      33: 3300160
+    second: Ground Light053
+  - first:
+      33: 3300162
+    second: Ground Light054
+  - first:
+      33: 3300164
+    second: Ground Light055
+  - first:
+      33: 3300166
+    second: Ground Light056
+  - first:
+      33: 3300168
+    second: Ground Light057
+  - first:
+      33: 3300170
+    second: Ground Light058
+  - first:
+      33: 3300172
+    second: Ground Light059
+  - first:
+      33: 3300174
+    second: Ground Light060
+  - first:
+      33: 3300176
+    second: Ground Light061
+  - first:
+      33: 3300178
+    second: Ground Light062
+  - first:
+      33: 3300180
+    second: Ground Light063
+  - first:
+      33: 3300182
+    second: Ground Light064
+  - first:
+      33: 3300184
+    second: Ground Light065
+  - first:
+      33: 3300186
+    second: Ground Light066
+  - first:
+      33: 3300188
+    second: Ground Light067
+  - first:
+      33: 3300190
+    second: Ground Light068
+  - first:
+      33: 3300192
+    second: Ground Light069
+  - first:
+      33: 3300194
+    second: Ground Light070
+  - first:
+      33: 3300196
+    second: Ground Light071
+  - first:
+      33: 3300198
+    second: Ground Light072
+  - first:
+      33: 3300200
+    second: Ground Light073
+  - first:
+      33: 3300202
+    second: Ground Light074
+  - first:
+      33: 3300204
+    second: Ground Light075
+  - first:
+      33: 3300206
+    second: Ground Light076
+  - first:
+      33: 3300208
+    second: Ground Light077
+  - first:
+      33: 3300210
+    second: Ground Light078
+  - first:
+      33: 3300212
+    second: low
+  - first:
+      33: 3300214
+    second: low001
+  - first:
+      33: 3300216
+    second: low002
+  - first:
+      33: 3300218
+    second: low003
+  - first:
+      33: 3300220
+    second: low016
+  - first:
+      33: 3300222
+    second: low019
+  - first:
+      33: 3300224
+    second: low020
+  - first:
+      33: 3300226
+    second: low021
+  - first:
+      33: 3300228
+    second: low022
+  - first:
+      33: 3300230
+    second: low023
+  - first:
+      33: 3300232
+    second: low024
+  - first:
+      33: 3300234
+    second: low025
+  - first:
+      33: 3300236
+    second: low026
+  - first:
+      33: 3300238
+    second: low027
+  - first:
+      33: 3300240
+    second: low028
+  - first:
+      33: 3300242
+    second: low029
+  - first:
+      33: 3300244
+    second: low030
+  - first:
+      33: 3300246
+    second: low031
+  - first:
+      33: 3300248
+    second: low032
+  - first:
+      33: 3300250
+    second: low033
+  - first:
+      33: 3300252
+    second: low034
+  - first:
+      33: 3300254
+    second: low035
+  - first:
+      33: 3300256
+    second: low036
+  - first:
+      33: 3300258
+    second: low037
+  - first:
+      33: 3300260
+    second: low038
+  - first:
+      33: 3300262
+    second: low039
+  - first:
+      33: 3300264
+    second: low040
+  - first:
+      33: 3300266
+    second: low041
+  - first:
+      33: 3300268
+    second: low042
+  - first:
+      33: 3300270
+    second: low043
+  - first:
+      33: 3300272
+    second: low044
+  - first:
+      33: 3300274
+    second: low045
+  - first:
+      33: 3300276
+    second: low046
+  - first:
+      33: 3300278
+    second: low047
+  - first:
+      33: 3300280
+    second: low048
+  - first:
+      33: 3300282
+    second: low049
+  - first:
+      33: 3300284
+    second: low050
+  - first:
+      33: 3300286
+    second: low051
+  - first:
+      33: 3300288
+    second: low052
+  - first:
+      33: 3300290
+    second: low053
+  - first:
+      33: 3300292
+    second: low054
+  - first:
+      33: 3300294
+    second: low055
+  - first:
+      33: 3300296
+    second: low056
+  - first:
+      33: 3300298
+    second: low057
+  - first:
+      33: 3300300
+    second: low058
+  - first:
+      33: 3300302
+    second: low059
+  - first:
+      33: 3300304
+    second: low060
+  - first:
+      33: 3300306
+    second: low061
+  - first:
+      33: 3300308
+    second: low062
+  - first:
+      33: 3300310
+    second: low063
+  - first:
+      33: 3300312
+    second: Object002
+  - first:
+      33: 3300314
+    second: Object003
+  - first:
+      33: 3300316
+    second: Object004
+  - first:
+      33: 3300318
+    second: Object005
+  - first:
+      33: 3300320
+    second: Object006
+  - first:
+      33: 3300322
+    second: Object007
+  - first:
+      33: 3300324
+    second: Object008
+  - first:
+      33: 3300326
+    second: Object009
+  - first:
+      33: 3300328
+    second: Object010
+  - first:
+      33: 3300330
+    second: Object011
+  - first:
+      33: 3300332
+    second: Object047
+  - first:
+      33: 3300334
+    second: Object048
+  - first:
+      33: 3300336
+    second: Object049
+  - first:
+      33: 3300338
+    second: Object050
+  - first:
+      33: 3300340
+    second: Object051
+  - first:
+      33: 3300342
+    second: Object052
+  - first:
+      33: 3300344
+    second: Object053
+  - first:
+      33: 3300346
+    second: Object054
+  - first:
+      33: 3300348
+    second: Object055
+  - first:
+      33: 3300350
+    second: Object056
+  - first:
+      33: 3300352
+    second: Object057
+  - first:
+      33: 3300354
+    second: Object058
+  - first:
+      33: 3300356
+    second: Object059
+  - first:
+      33: 3300358
+    second: Object060
+  - first:
+      33: 3300360
+    second: Object061
+  - first:
+      33: 3300362
+    second: Object062
+  - first:
+      33: 3300364
+    second: Object063
+  - first:
+      33: 3300366
+    second: Object064
+  - first:
+      33: 3300368
+    second: Object065
+  - first:
+      33: 3300370
+    second: Object066
+  - first:
+      33: 3300372
+    second: Object067
+  - first:
+      33: 3300374
+    second: Object068
+  - first:
+      33: 3300376
+    second: Object069
+  - first:
+      33: 3300378
+    second: Object070
+  - first:
+      33: 3300380
+    second: Object071
+  - first:
+      33: 3300382
+    second: Object072
+  - first:
+      33: 3300384
+    second: Object073
+  - first:
+      33: 3300386
+    second: Object074
+  - first:
+      33: 3300388
+    second: Object075
+  - first:
+      33: 3300390
+    second: Object076
+  - first:
+      33: 3300392
+    second: Object077
+  - first:
+      33: 3300394
+    second: Object078
+  - first:
+      33: 3300396
+    second: Object079
+  - first:
+      33: 3300398
+    second: Object080
+  - first:
+      33: 3300400
+    second: Object081
+  - first:
+      33: 3300402
+    second: Object082
+  - first:
+      33: 3300404
+    second: Object083
+  - first:
+      33: 3300406
+    second: Object084
+  - first:
+      33: 3300408
+    second: Object085
+  - first:
+      33: 3300410
+    second: Object086
+  - first:
+      33: 3300412
+    second: Object087
+  - first:
+      33: 3300414
+    second: Object088
+  - first:
+      33: 3300416
+    second: Object089
+  - first:
+      33: 3300418
+    second: Object090
+  - first:
+      33: 3300420
+    second: Object091
+  - first:
+      33: 3300422
+    second: Object092
+  - first:
+      33: 3300424
+    second: Object093
+  - first:
+      33: 3300426
+    second: Object094
+  - first:
+      33: 3300428
+    second: Object095
+  - first:
+      33: 3300430
+    second: Object096
+  - first:
+      33: 3300432
+    second: Object097
+  - first:
+      33: 3300434
+    second: Object098
+  - first:
+      33: 3300436
+    second: Object099
+  - first:
+      33: 3300438
+    second: Object100
+  - first:
+      33: 3300440
+    second: Object101
+  - first:
+      33: 3300442
+    second: Object102
+  - first:
+      33: 3300444
+    second: Object103
+  - first:
+      33: 3300446
+    second: Object104
+  - first:
+      33: 3300448
+    second: Object105
+  - first:
+      33: 3300450
+    second: Object106
+  - first:
+      33: 3300452
+    second: Object115
+  - first:
+      33: 3300454
+    second: Object116
+  - first:
+      33: 3300456
+    second: Object117
+  - first:
+      33: 3300458
+    second: Object118
+  - first:
+      33: 3300460
+    second: Object119
+  - first:
+      33: 3300462
+    second: Object120
+  - first:
+      33: 3300464
+    second: Object121
+  - first:
+      33: 3300466
+    second: Object122
+  - first:
+      33: 3300468
+    second: Object123
+  - first:
+      33: 3300470
+    second: Object124
+  - first:
+      33: 3300472
+    second: Object125
+  - first:
+      33: 3300474
+    second: Object126
+  - first:
+      33: 3300476
+    second: Object127
+  - first:
+      33: 3300478
+    second: Object128
+  - first:
+      33: 3300480
+    second: Object129
+  - first:
+      33: 3300482
+    second: Object130
+  - first:
+      33: 3300484
+    second: Object131
+  - first:
+      33: 3300486
+    second: Object132
+  - first:
+      33: 3300488
+    second: Object133
+  - first:
+      33: 3300490
+    second: Object134
+  - first:
+      33: 3300492
+    second: Object135
+  - first:
+      33: 3300494
+    second: Object136
+  - first:
+      33: 3300496
+    second: Object137
+  - first:
+      33: 3300498
+    second: Object138
+  - first:
+      33: 3300500
+    second: Object139
+  - first:
+      33: 3300502
+    second: Object140
+  - first:
+      33: 3300504
+    second: Object141
+  - first:
+      33: 3300506
+    second: Object142
+  - first:
+      33: 3300508
+    second: Object143
+  - first:
+      33: 3300510
+    second: Object144
+  - first:
+      33: 3300512
+    second: Object145
+  - first:
+      33: 3300514
+    second: Object146
+  - first:
+      33: 3300516
+    second: Object147
+  - first:
+      33: 3300518
+    second: Object148
+  - first:
+      33: 3300520
+    second: Object149
+  - first:
+      33: 3300522
+    second: Object150
+  - first:
+      33: 3300524
+    second: Object151
+  - first:
+      33: 3300526
+    second: Object152
+  - first:
+      33: 3300528
+    second: Object153
+  - first:
+      33: 3300530
+    second: Object154
+  - first:
+      33: 3300532
+    second: Object155
+  - first:
+      33: 3300534
+    second: Object156
+  - first:
+      33: 3300536
+    second: Object157
+  - first:
+      33: 3300538
+    second: Object158
+  - first:
+      33: 3300540
+    second: Object159
+  - first:
+      33: 3300542
+    second: Object160
+  - first:
+      33: 3300544
+    second: Object161
+  - first:
+      33: 3300546
+    second: Object162
+  - first:
+      33: 3300548
+    second: Object163
+  - first:
+      33: 3300550
+    second: Object164
+  - first:
+      33: 3300552
+    second: Object165
+  - first:
+      33: 3300554
+    second: Object166
+  - first:
+      33: 3300556
+    second: Object167
+  - first:
+      33: 3300558
+    second: Object168
+  - first:
+      33: 3300560
+    second: Object169
+  - first:
+      33: 3300562
+    second: Object170
+  - first:
+      33: 3300564
+    second: Object171
+  - first:
+      33: 3300566
+    second: Object172
+  - first:
+      33: 3300568
+    second: Object173
+  - first:
+      33: 3300570
+    second: Object174
+  - first:
+      33: 3300572
+    second: Object175
+  - first:
+      33: 3300574
+    second: Object176
+  - first:
+      33: 3300576
+    second: Object177
+  - first:
+      33: 3300578
+    second: Object178
+  - first:
+      33: 3300580
+    second: Object179
+  - first:
+      33: 3300582
+    second: Object180
+  - first:
+      33: 3300584
+    second: Object181
+  - first:
+      33: 3300586
+    second: Object182
+  - first:
+      33: 3300588
+    second: Object183
+  - first:
+      33: 3300590
+    second: Object184
+  - first:
+      33: 3300592
+    second: Object185
+  - first:
+      33: 3300594
+    second: Object186
+  - first:
+      33: 3300596
+    second: Object187
+  - first:
+      33: 3300598
+    second: Object188
+  - first:
+      33: 3300600
+    second: Object189
+  - first:
+      33: 3300602
+    second: Object190
+  - first:
+      33: 3300604
+    second: Object191
+  - first:
+      33: 3300606
+    second: Object192
+  - first:
+      33: 3300608
+    second: Object193
+  - first:
+      33: 3300610
+    second: Object194
+  - first:
+      33: 3300612
+    second: Object195
+  - first:
+      33: 3300614
+    second: Object196
+  - first:
+      33: 3300616
+    second: Object197
+  - first:
+      33: 3300618
+    second: Object198
+  - first:
+      33: 3300620
+    second: Object199
+  - first:
+      33: 3300622
+    second: Racing Gate
+  - first:
+      33: 3300624
+    second: Red_tire_steak
+  - first:
+      33: 3300626
+    second: Red_tire_steak001
+  - first:
+      33: 3300628
+    second: Red_tire_steak002
+  - first:
+      33: 3300630
+    second: Red_tire_steak003
+  - first:
+      33: 3300632
+    second: Red_tire_steak004
+  - first:
+      33: 3300634
+    second: Red_tire_steak005
+  - first:
+      33: 3300636
+    second: Red_tire_steak006
+  - first:
+      33: 3300638
+    second: Red_tire_steak007
+  - first:
+      33: 3300640
+    second: Red_tire_steak008
+  - first:
+      33: 3300642
+    second: Red_tire_steak009
+  - first:
+      33: 3300644
+    second: Red_tire_steak010
+  - first:
+      33: 3300646
+    second: Red_tire_steak011
+  - first:
+      33: 3300648
+    second: Red_tire_steak012
+  - first:
+      33: 3300650
+    second: Red_tire_steak013
+  - first:
+      33: 3300652
+    second: Road
+  - first:
+      33: 3300654
+    second: Road Arrow
+  - first:
+      33: 3300656
+    second: Road Arrow001
+  - first:
+      33: 3300658
+    second: Road Arrow002
+  - first:
+      33: 3300660
+    second: Road Arrow003
+  - first:
+      33: 3300662
+    second: Road Arrow004
+  - first:
+      33: 3300664
+    second: Road Arrow005
+  - first:
+      33: 3300666
+    second: Road Arrow006
+  - first:
+      33: 3300668
+    second: Road Arrow007
+  - first:
+      33: 3300670
+    second: Road Arrow009
+  - first:
+      33: 3300672
+    second: Road Arrow010
+  - first:
+      33: 3300674
+    second: Road Arrow012
+  - first:
+      33: 3300676
+    second: Road Arrow013
+  - first:
+      33: 3300678
+    second: snow rock b001
+  - first:
+      33: 3300680
+    second: snow rock b002
+  - first:
+      33: 3300682
+    second: snow rock b015
+  - first:
+      33: 3300684
+    second: snow rock b022
+  - first:
+      33: 3300686
+    second: snow rock b024
+  - first:
+      33: 3300688
+    second: snow rock b027
+  - first:
+      33: 3300690
+    second: snow rock b028
+  - first:
+      33: 3300692
+    second: snow rock b036
+  - first:
+      33: 3300694
+    second: snow rock b037
+  - first:
+      33: 3300696
+    second: snow rock b038
+  - first:
+      33: 3300698
+    second: snow rock b039
+  - first:
+      33: 3300700
+    second: snow rock b040
+  - first:
+      33: 3300702
+    second: snow rock b041
+  - first:
+      33: 3300704
+    second: snow rock b042
+  - first:
+      33: 3300706
+    second: snow rock b043
+  - first:
+      33: 3300708
+    second: snow rock b044
+  - first:
+      33: 3300710
+    second: Structure A
+  - first:
+      33: 3300712
+    second: Structure A001
+  - first:
+      33: 3300714
+    second: Structure A002
+  - first:
+      33: 3300716
+    second: Structure A003
+  - first:
+      33: 3300718
+    second: Structure B
+  - first:
+      33: 3300720
+    second: Structure B001
+  - first:
+      33: 3300722
+    second: Structure C
+  - first:
+      33: 3300724
+    second: Structure D
+  - first:
+      33: 3300726
+    second: Structure E
+  - first:
+      33: 3300728
+    second: Tent
+  - first:
+      33: 3300730
+    second: Tent002
+  - first:
+      33: 3300732
+    second: Tent003
+  - first:
+      33: 3300734
+    second: Terrain
+  - first:
+      33: 3300736
+    second: Traffic Car 006
+  - first:
+      33: 3300738
+    second: Traffic Car 007
+  - first:
+      33: 3300740
+    second: Traffic Car 008
+  - first:
+      33: 3300742
+    second: Traffic Car 009
+  - first:
+      33: 3300744
+    second: Traffic Car 010
+  - first:
+      33: 3300746
+    second: Traffic Car 011
+  - first:
+      33: 3300748
+    second: Traffic Car 02
+  - first:
+      33: 3300750
+    second: Traffic Car 03
+  - first:
+      33: 3300752
+    second: Traffic Car 04
+  - first:
+      33: 3300754
+    second: Traffic Car 05
+  - first:
+      33: 3300756
+    second: White_tyre_steak
+  - first:
+      33: 3300758
+    second: White_tyre_steak001
+  - first:
+      33: 3300760
+    second: White_tyre_steak002
+  - first:
+      33: 3300762
+    second: White_tyre_steak003
+  - first:
+      33: 3300764
+    second: White_tyre_steak004
+  - first:
+      33: 3300766
+    second: White_tyre_steak005
+  - first:
+      33: 3300768
+    second: White_tyre_steak006
+  - first:
+      33: 3300770
+    second: White_tyre_steak007
+  - first:
+      33: 3300772
+    second: White_tyre_steak008
+  - first:
+      33: 3300774
+    second: White_tyre_steak009
+  - first:
+      33: 3300776
+    second: White_tyre_steak010
+  - first:
+      33: 3300778
+    second: White_tyre_steak011
+  - first:
+      33: 3300780
+    second: White_tyre_steak012
+  - first:
+      33: 3300782
+    second: White_tyre_steak013
+  - first:
+      43: 4300000
+    second: Box003
+  - first:
+      43: 4300002
+    second: Terrain
+  - first:
+      43: 4300004
+    second: low
+  - first:
+      43: 4300006
+    second: snow rock b001
+  - first:
+      43: 4300008
+    second: low001
+  - first:
+      43: 4300010
+    second: snow rock b002
+  - first:
+      43: 4300012
+    second: low002
+  - first:
+      43: 4300014
+    second: low003
+  - first:
+      43: 4300016
+    second: snow rock b015
+  - first:
+      43: 4300018
+    second: snow rock b022
+  - first:
+      43: 4300020
+    second: snow rock b024
+  - first:
+      43: 4300022
+    second: snow rock b027
+  - first:
+      43: 4300024
+    second: snow rock b028
+  - first:
+      43: 4300026
+    second: low016
+  - first:
+      43: 4300028
+    second: low019
+  - first:
+      43: 4300030
+    second: low020
+  - first:
+      43: 4300032
+    second: low021
+  - first:
+      43: 4300034
+    second: snow rock b036
+  - first:
+      43: 4300036
+    second: Structure B
+  - first:
+      43: 4300038
+    second: Structure E
+  - first:
+      43: 4300040
+    second: Structure C
+  - first:
+      43: 4300042
+    second: Structure D
+  - first:
+      43: 4300044
+    second: Structure A
+  - first:
+      43: 4300046
+    second: Structure B001
+  - first:
+      43: 4300048
+    second: Structure A001
+  - first:
+      43: 4300050
+    second: low022
+  - first:
+      43: 4300052
+    second: snow rock b037
+  - first:
+      43: 4300054
+    second: low023
+  - first:
+      43: 4300056
+    second: low024
+  - first:
+      43: 4300058
+    second: snow rock b038
+  - first:
+      43: 4300060
+    second: low025
+  - first:
+      43: 4300062
+    second: snow rock b039
+  - first:
+      43: 4300064
+    second: low026
+  - first:
+      43: 4300066
+    second: low027
+  - first:
+      43: 4300068
+    second: low028
+  - first:
+      43: 4300070
+    second: low029
+  - first:
+      43: 4300072
+    second: low030
+  - first:
+      43: 4300074
+    second: low031
+  - first:
+      43: 4300076
+    second: low032
+  - first:
+      43: 4300078
+    second: low033
+  - first:
+      43: 4300080
+    second: low034
+  - first:
+      43: 4300082
+    second: low035
+  - first:
+      43: 4300084
+    second: low036
+  - first:
+      43: 4300086
+    second: snow rock b040
+  - first:
+      43: 4300088
+    second: low037
+  - first:
+      43: 4300090
+    second: low038
+  - first:
+      43: 4300092
+    second: low039
+  - first:
+      43: 4300094
+    second: low040
+  - first:
+      43: 4300096
+    second: low041
+  - first:
+      43: 4300098
+    second: low042
+  - first:
+      43: 4300100
+    second: low043
+  - first:
+      43: 4300102
+    second: low044
+  - first:
+      43: 4300104
+    second: snow rock b041
+  - first:
+      43: 4300106
+    second: Structure A002
+  - first:
+      43: 4300108
+    second: low045
+  - first:
+      43: 4300110
+    second: snow rock b042
+  - first:
+      43: 4300112
+    second: Structure A003
+  - first:
+      43: 4300114
+    second: low046
+  - first:
+      43: 4300116
+    second: snow rock b043
+  - first:
+      43: 4300118
+    second: Bridge KL
+  - first:
+      43: 4300120
+    second: Bridge pillar A
+  - first:
+      43: 4300122
+    second: Bridge pillar B
+  - first:
+      43: 4300124
+    second: low047
+  - first:
+      43: 4300126
+    second: low048
+  - first:
+      43: 4300128
+    second: low049
+  - first:
+      43: 4300130
+    second: low050
+  - first:
+      43: 4300132
+    second: low051
+  - first:
+      43: 4300134
+    second: low052
+  - first:
+      43: 4300136
+    second: low053
+  - first:
+      43: 4300138
+    second: low054
+  - first:
+      43: 4300140
+    second: low055
+  - first:
+      43: 4300142
+    second: Bouy
+  - first:
+      43: 4300144
+    second: Bouy001
+  - first:
+      43: 4300146
+    second: Bouy002
+  - first:
+      43: 4300148
+    second: Bouy003
+  - first:
+      43: 4300150
+    second: Bouy004
+  - first:
+      43: 4300152
+    second: Bouy005
+  - first:
+      43: 4300154
+    second: Racing Gate
+  - first:
+      43: 4300156
+    second: Red_tire_steak
+  - first:
+      43: 4300158
+    second: White_tyre_steak
+  - first:
+      43: 4300160
+    second: Red_tire_steak001
+  - first:
+      43: 4300162
+    second: White_tyre_steak001
+  - first:
+      43: 4300164
+    second: Red_tire_steak002
+  - first:
+      43: 4300166
+    second: White_tyre_steak002
+  - first:
+      43: 4300168
+    second: Red_tire_steak003
+  - first:
+      43: 4300170
+    second: White_tyre_steak003
+  - first:
+      43: 4300172
+    second: Red_tire_steak004
+  - first:
+      43: 4300174
+    second: White_tyre_steak004
+  - first:
+      43: 4300176
+    second: Red_tire_steak005
+  - first:
+      43: 4300178
+    second: White_tyre_steak005
+  - first:
+      43: 4300180
+    second: White_tyre_steak006
+  - first:
+      43: 4300182
+    second: Red_tire_steak006
+  - first:
+      43: 4300184
+    second: White_tyre_steak007
+  - first:
+      43: 4300186
+    second: Red_tire_steak007
+  - first:
+      43: 4300188
+    second: White_tyre_steak008
+  - first:
+      43: 4300190
+    second: White_tyre_steak009
+  - first:
+      43: 4300192
+    second: Red_tire_steak008
+  - first:
+      43: 4300194
+    second: White_tyre_steak010
+  - first:
+      43: 4300196
+    second: Red_tire_steak009
+  - first:
+      43: 4300198
+    second: White_tyre_steak011
+  - first:
+      43: 4300200
+    second: Red_tire_steak010
+  - first:
+      43: 4300202
+    second: White_tyre_steak012
+  - first:
+      43: 4300204
+    second: Red_tire_steak011
+  - first:
+      43: 4300206
+    second: White_tyre_steak013
+  - first:
+      43: 4300208
+    second: Red_tire_steak012
+  - first:
+      43: 4300210
+    second: Red_tire_steak013
+  - first:
+      43: 4300212
+    second: Tent
+  - first:
+      43: 4300214
+    second: Road Arrow
+  - first:
+      43: 4300216
+    second: Flash Light
+  - first:
+      43: 4300218
+    second: Ground Light
+  - first:
+      43: 4300220
+    second: Banner A
+  - first:
+      43: 4300222
+    second: Flash Light001
+  - first:
+      43: 4300224
+    second: Flash Light002
+  - first:
+      43: 4300226
+    second: Flash Light003
+  - first:
+      43: 4300228
+    second: Flash Light004
+  - first:
+      43: 4300230
+    second: Flash Light005
+  - first:
+      43: 4300232
+    second: Ground Light001
+  - first:
+      43: 4300234
+    second: Ground Light002
+  - first:
+      43: 4300236
+    second: Ground Light003
+  - first:
+      43: 4300238
+    second: Ground Light004
+  - first:
+      43: 4300240
+    second: Ground Light005
+  - first:
+      43: 4300242
+    second: Ground Light006
+  - first:
+      43: 4300244
+    second: Ground Light007
+  - first:
+      43: 4300246
+    second: Ground Light008
+  - first:
+      43: 4300248
+    second: Ground Light009
+  - first:
+      43: 4300250
+    second: Ground Light010
+  - first:
+      43: 4300252
+    second: Ground Light011
+  - first:
+      43: 4300254
+    second: Ground Light012
+  - first:
+      43: 4300256
+    second: Ground Light013
+  - first:
+      43: 4300258
+    second: Ground Light014
+  - first:
+      43: 4300260
+    second: Ground Light015
+  - first:
+      43: 4300262
+    second: Ground Light016
+  - first:
+      43: 4300264
+    second: Ground Light017
+  - first:
+      43: 4300266
+    second: Ground Light018
+  - first:
+      43: 4300268
+    second: Ground Light019
+  - first:
+      43: 4300270
+    second: Ground Light020
+  - first:
+      43: 4300272
+    second: Ground Light021
+  - first:
+      43: 4300274
+    second: Ground Light022
+  - first:
+      43: 4300276
+    second: Ground Light023
+  - first:
+      43: 4300278
+    second: Ground Light024
+  - first:
+      43: 4300280
+    second: Ground Light025
+  - first:
+      43: 4300282
+    second: Ground Light026
+  - first:
+      43: 4300284
+    second: Ground Light027
+  - first:
+      43: 4300286
+    second: Ground Light028
+  - first:
+      43: 4300288
+    second: Ground Light029
+  - first:
+      43: 4300290
+    second: Ground Light030
+  - first:
+      43: 4300292
+    second: Ground Light031
+  - first:
+      43: 4300294
+    second: Ground Light032
+  - first:
+      43: 4300296
+    second: Ground Light033
+  - first:
+      43: 4300298
+    second: Ground Light034
+  - first:
+      43: 4300300
+    second: Ground Light035
+  - first:
+      43: 4300302
+    second: Ground Light036
+  - first:
+      43: 4300304
+    second: Ground Light037
+  - first:
+      43: 4300306
+    second: Ground Light038
+  - first:
+      43: 4300308
+    second: Ground Light039
+  - first:
+      43: 4300310
+    second: Ground Light040
+  - first:
+      43: 4300312
+    second: Ground Light041
+  - first:
+      43: 4300314
+    second: Ground Light042
+  - first:
+      43: 4300316
+    second: Ground Light043
+  - first:
+      43: 4300318
+    second: Ground Light044
+  - first:
+      43: 4300320
+    second: Ground Light045
+  - first:
+      43: 4300322
+    second: Ground Light046
+  - first:
+      43: 4300324
+    second: Ground Light047
+  - first:
+      43: 4300326
+    second: Ground Light048
+  - first:
+      43: 4300328
+    second: Ground Light049
+  - first:
+      43: 4300330
+    second: Ground Light050
+  - first:
+      43: 4300332
+    second: Ground Light051
+  - first:
+      43: 4300334
+    second: Ground Light052
+  - first:
+      43: 4300336
+    second: Ground Light053
+  - first:
+      43: 4300338
+    second: Ground Light054
+  - first:
+      43: 4300340
+    second: Ground Light055
+  - first:
+      43: 4300342
+    second: Ground Light056
+  - first:
+      43: 4300344
+    second: Ground Light057
+  - first:
+      43: 4300346
+    second: Ground Light058
+  - first:
+      43: 4300348
+    second: Ground Light059
+  - first:
+      43: 4300350
+    second: Ground Light060
+  - first:
+      43: 4300352
+    second: Ground Light061
+  - first:
+      43: 4300354
+    second: Ground Light062
+  - first:
+      43: 4300356
+    second: Ground Light063
+  - first:
+      43: 4300358
+    second: Ground Light064
+  - first:
+      43: 4300360
+    second: Ground Light065
+  - first:
+      43: 4300362
+    second: Ground Light066
+  - first:
+      43: 4300364
+    second: Ground Light067
+  - first:
+      43: 4300366
+    second: Ground Light068
+  - first:
+      43: 4300368
+    second: Ground Light069
+  - first:
+      43: 4300370
+    second: Ground Light070
+  - first:
+      43: 4300372
+    second: Ground Light071
+  - first:
+      43: 4300374
+    second: Ground Light072
+  - first:
+      43: 4300376
+    second: Ground Light073
+  - first:
+      43: 4300378
+    second: Ground Light074
+  - first:
+      43: 4300380
+    second: Ground Light075
+  - first:
+      43: 4300382
+    second: Ground Light076
+  - first:
+      43: 4300384
+    second: Ground Light077
+  - first:
+      43: 4300386
+    second: Ground Light078
+  - first:
+      43: 4300388
+    second: Road Arrow001
+  - first:
+      43: 4300390
+    second: Road Arrow002
+  - first:
+      43: 4300392
+    second: Road Arrow003
+  - first:
+      43: 4300394
+    second: Road Arrow004
+  - first:
+      43: 4300396
+    second: Road Arrow005
+  - first:
+      43: 4300398
+    second: Road Arrow006
+  - first:
+      43: 4300400
+    second: Road Arrow007
+  - first:
+      43: 4300402
+    second: Road Arrow009
+  - first:
+      43: 4300404
+    second: Road Arrow010
+  - first:
+      43: 4300406
+    second: Road Arrow012
+  - first:
+      43: 4300408
+    second: Road Arrow013
+  - first:
+      43: 4300410
+    second: Bouy006
+  - first:
+      43: 4300412
+    second: Tent002
+  - first:
+      43: 4300414
+    second: Tent003
+  - first:
+      43: 4300416
+    second: Banner A001
+  - first:
+      43: 4300418
+    second: Banner A002
+  - first:
+      43: 4300420
+    second: Banner A003
+  - first:
+      43: 4300422
+    second: Banner A004
+  - first:
+      43: 4300424
+    second: Banner A005
+  - first:
+      43: 4300426
+    second: Banner A006
+  - first:
+      43: 4300428
+    second: Banner A007
+  - first:
+      43: 4300430
+    second: Banner A008
+  - first:
+      43: 4300432
+    second: low056
+  - first:
+      43: 4300434
+    second: low057
+  - first:
+      43: 4300436
+    second: Flash Light006
+  - first:
+      43: 4300438
+    second: low058
+  - first:
+      43: 4300440
+    second: low059
+  - first:
+      43: 4300442
+    second: low060
+  - first:
+      43: 4300444
+    second: low061
+  - first:
+      43: 4300446
+    second: low062
+  - first:
+      43: 4300448
+    second: Traffic Car 05
+  - first:
+      43: 4300450
+    second: Traffic Car 04
+  - first:
+      43: 4300452
+    second: Traffic Car 03
+  - first:
+      43: 4300454
+    second: Traffic Car 02
+  - first:
+      43: 4300456
+    second: Traffic Car 006
+  - first:
+      43: 4300458
+    second: Traffic Car 007
+  - first:
+      43: 4300460
+    second: Traffic Car 008
+  - first:
+      43: 4300462
+    second: Traffic Car 009
+  - first:
+      43: 4300464
+    second: Traffic Car 010
+  - first:
+      43: 4300466
+    second: Traffic Car 011
+  - first:
+      43: 4300468
+    second: snow rock b044
+  - first:
+      43: 4300470
+    second: Road
+  - first:
+      43: 4300472
+    second: low063
+  - first:
+      43: 4300474
+    second: Object002
+  - first:
+      43: 4300476
+    second: Object003
+  - first:
+      43: 4300478
+    second: Object004
+  - first:
+      43: 4300480
+    second: Object005
+  - first:
+      43: 4300482
+    second: Object006
+  - first:
+      43: 4300484
+    second: Object007
+  - first:
+      43: 4300486
+    second: Object008
+  - first:
+      43: 4300488
+    second: Object009
+  - first:
+      43: 4300490
+    second: Object010
+  - first:
+      43: 4300492
+    second: Object011
+  - first:
+      43: 4300494
+    second: Object047
+  - first:
+      43: 4300496
+    second: Object048
+  - first:
+      43: 4300498
+    second: Object049
+  - first:
+      43: 4300500
+    second: Object050
+  - first:
+      43: 4300502
+    second: Object051
+  - first:
+      43: 4300504
+    second: Object052
+  - first:
+      43: 4300506
+    second: Object053
+  - first:
+      43: 4300508
+    second: Object054
+  - first:
+      43: 4300510
+    second: Object055
+  - first:
+      43: 4300512
+    second: Object056
+  - first:
+      43: 4300514
+    second: Object057
+  - first:
+      43: 4300516
+    second: Object058
+  - first:
+      43: 4300518
+    second: Object059
+  - first:
+      43: 4300520
+    second: Object060
+  - first:
+      43: 4300522
+    second: Object061
+  - first:
+      43: 4300524
+    second: Object062
+  - first:
+      43: 4300526
+    second: Object063
+  - first:
+      43: 4300528
+    second: Object064
+  - first:
+      43: 4300530
+    second: Object065
+  - first:
+      43: 4300532
+    second: Object066
+  - first:
+      43: 4300534
+    second: Object067
+  - first:
+      43: 4300536
+    second: Object068
+  - first:
+      43: 4300538
+    second: Object069
+  - first:
+      43: 4300540
+    second: Object070
+  - first:
+      43: 4300542
+    second: Object071
+  - first:
+      43: 4300544
+    second: Object072
+  - first:
+      43: 4300546
+    second: Object073
+  - first:
+      43: 4300548
+    second: Object074
+  - first:
+      43: 4300550
+    second: Object075
+  - first:
+      43: 4300552
+    second: Object076
+  - first:
+      43: 4300554
+    second: Object077
+  - first:
+      43: 4300556
+    second: Object078
+  - first:
+      43: 4300558
+    second: Object079
+  - first:
+      43: 4300560
+    second: Object080
+  - first:
+      43: 4300562
+    second: Object081
+  - first:
+      43: 4300564
+    second: Object082
+  - first:
+      43: 4300566
+    second: Object083
+  - first:
+      43: 4300568
+    second: Object084
+  - first:
+      43: 4300570
+    second: Object085
+  - first:
+      43: 4300572
+    second: Object086
+  - first:
+      43: 4300574
+    second: Object087
+  - first:
+      43: 4300576
+    second: Object088
+  - first:
+      43: 4300578
+    second: Object089
+  - first:
+      43: 4300580
+    second: Object090
+  - first:
+      43: 4300582
+    second: Object091
+  - first:
+      43: 4300584
+    second: Object092
+  - first:
+      43: 4300586
+    second: Object093
+  - first:
+      43: 4300588
+    second: Object094
+  - first:
+      43: 4300590
+    second: Object095
+  - first:
+      43: 4300592
+    second: Object096
+  - first:
+      43: 4300594
+    second: Object097
+  - first:
+      43: 4300596
+    second: Object098
+  - first:
+      43: 4300598
+    second: Object099
+  - first:
+      43: 4300600
+    second: Object100
+  - first:
+      43: 4300602
+    second: Object101
+  - first:
+      43: 4300604
+    second: Object102
+  - first:
+      43: 4300606
+    second: Object103
+  - first:
+      43: 4300608
+    second: Object104
+  - first:
+      43: 4300610
+    second: Object105
+  - first:
+      43: 4300612
+    second: Object106
+  - first:
+      43: 4300614
+    second: Object115
+  - first:
+      43: 4300616
+    second: Object116
+  - first:
+      43: 4300618
+    second: Object117
+  - first:
+      43: 4300620
+    second: Object118
+  - first:
+      43: 4300622
+    second: Object119
+  - first:
+      43: 4300624
+    second: Object120
+  - first:
+      43: 4300626
+    second: Object121
+  - first:
+      43: 4300628
+    second: Object122
+  - first:
+      43: 4300630
+    second: Object123
+  - first:
+      43: 4300632
+    second: Object124
+  - first:
+      43: 4300634
+    second: Object125
+  - first:
+      43: 4300636
+    second: Object126
+  - first:
+      43: 4300638
+    second: Object127
+  - first:
+      43: 4300640
+    second: Object128
+  - first:
+      43: 4300642
+    second: Object129
+  - first:
+      43: 4300644
+    second: Object130
+  - first:
+      43: 4300646
+    second: Object131
+  - first:
+      43: 4300648
+    second: Object132
+  - first:
+      43: 4300650
+    second: Object133
+  - first:
+      43: 4300652
+    second: Object134
+  - first:
+      43: 4300654
+    second: Object135
+  - first:
+      43: 4300656
+    second: Object136
+  - first:
+      43: 4300658
+    second: Object137
+  - first:
+      43: 4300660
+    second: Object138
+  - first:
+      43: 4300662
+    second: Object139
+  - first:
+      43: 4300664
+    second: Object140
+  - first:
+      43: 4300666
+    second: Object141
+  - first:
+      43: 4300668
+    second: Object142
+  - first:
+      43: 4300670
+    second: Object143
+  - first:
+      43: 4300672
+    second: Object144
+  - first:
+      43: 4300674
+    second: Object145
+  - first:
+      43: 4300676
+    second: Object146
+  - first:
+      43: 4300678
+    second: Object147
+  - first:
+      43: 4300680
+    second: Object148
+  - first:
+      43: 4300682
+    second: Object149
+  - first:
+      43: 4300684
+    second: Object150
+  - first:
+      43: 4300686
+    second: Object151
+  - first:
+      43: 4300688
+    second: Object152
+  - first:
+      43: 4300690
+    second: Object153
+  - first:
+      43: 4300692
+    second: Object154
+  - first:
+      43: 4300694
+    second: Object155
+  - first:
+      43: 4300696
+    second: Object156
+  - first:
+      43: 4300698
+    second: Object157
+  - first:
+      43: 4300700
+    second: Object158
+  - first:
+      43: 4300702
+    second: Object159
+  - first:
+      43: 4300704
+    second: Object160
+  - first:
+      43: 4300706
+    second: Object161
+  - first:
+      43: 4300708
+    second: Object162
+  - first:
+      43: 4300710
+    second: Object163
+  - first:
+      43: 4300712
+    second: Object164
+  - first:
+      43: 4300714
+    second: Object165
+  - first:
+      43: 4300716
+    second: Object166
+  - first:
+      43: 4300718
+    second: Object167
+  - first:
+      43: 4300720
+    second: Object168
+  - first:
+      43: 4300722
+    second: Object169
+  - first:
+      43: 4300724
+    second: Object170
+  - first:
+      43: 4300726
+    second: Object171
+  - first:
+      43: 4300728
+    second: Object172
+  - first:
+      43: 4300730
+    second: Object173
+  - first:
+      43: 4300732
+    second: Object174
+  - first:
+      43: 4300734
+    second: Object175
+  - first:
+      43: 4300736
+    second: Object176
+  - first:
+      43: 4300738
+    second: Object177
+  - first:
+      43: 4300740
+    second: Object178
+  - first:
+      43: 4300742
+    second: Object179
+  - first:
+      43: 4300744
+    second: Object180
+  - first:
+      43: 4300746
+    second: Object181
+  - first:
+      43: 4300748
+    second: Object182
+  - first:
+      43: 4300750
+    second: Object183
+  - first:
+      43: 4300752
+    second: Object184
+  - first:
+      43: 4300754
+    second: Object185
+  - first:
+      43: 4300756
+    second: Object186
+  - first:
+      43: 4300758
+    second: Object187
+  - first:
+      43: 4300760
+    second: Object188
+  - first:
+      43: 4300762
+    second: Object189
+  - first:
+      43: 4300764
+    second: Object190
+  - first:
+      43: 4300766
+    second: Object191
+  - first:
+      43: 4300768
+    second: Object192
+  - first:
+      43: 4300770
+    second: Object193
+  - first:
+      43: 4300772
+    second: Object194
+  - first:
+      43: 4300774
+    second: Object195
+  - first:
+      43: 4300776
+    second: Object196
+  - first:
+      43: 4300778
+    second: Object197
+  - first:
+      43: 4300780
+    second: Object198
+  - first:
+      43: 4300782
+    second: Object199
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #282
+    second: {fileID: 2100000, guid: e1a2763552e1e1941adfce041ccfd962, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #283
+    second: {fileID: 2100000, guid: 907b2e7258b9eb141a6f5262ae9fa1ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material #284
+    second: {fileID: 2100000, guid: eac8373d9e2647146a673989fed04cf4, type: 2}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties:
+    - '#BAKERY{"meshName":["White_tyre_steak013","White_tyre_steak012","White_tyre_steak011","White_tyre_steak010","White_tyre_steak009","White_tyre_steak008","White_tyre_steak007","White_tyre_steak006","White_tyre_steak005","White_tyre_steak004","White_tyre_steak003","White_tyre_steak002","White_tyre_steak001","White_tyre_steak","Traffic
+      Car 05","Traffic Car 04","Traffic Car 03","Traffic Car 02","Traffic Car 011","Traffic
+      Car 010","Traffic Car 009","Traffic Car 008","Traffic Car 007","Traffic Car
+      006","Terrain","Tent003","Tent002","Tent","Structure E","Structure D","Structure
+      C","Structure B001","Structure B","Structure A003","Structure A002","Structure
+      A001","Structure A","snow rock b044","snow rock b043","snow rock b042","snow
+      rock b041","snow rock b040","snow rock b039","snow rock b038","snow rock b037","snow
+      rock b036","snow rock b028","snow rock b027","snow rock b024","snow rock b022","snow
+      rock b015","snow rock b002","snow rock b001","Road Arrow013","Road Arrow012","Road
+      Arrow010","Road Arrow009","Road Arrow007","Road Arrow006","Road Arrow005","Road
+      Arrow004","Road Arrow003","Road Arrow002","Road Arrow001","Road Arrow","Road","Red_tire_steak013","Red_tire_steak012","Red_tire_steak011","Red_tire_steak010","Red_tire_steak009","Red_tire_steak008","Red_tire_steak007","Red_tire_steak006","Red_tire_steak005","Red_tire_steak004","Red_tire_steak003","Red_tire_steak002","Red_tire_steak001","Red_tire_steak","Racing
+      Gate","Object199","Object198","Object197","Object196","Object195","Object194","Object193","Object192","Object191","Object190","Object189","Object188","Object187","Object186","Object185","Object184","Object183","Object182","Object181","Object180","Object179","Object178","Object177","Object176","Object175","Object174","Object173","Object172","Object171","Object170","Object169","Object168","Object167","Object166","Object165","Object164","Object163","Object162","Object161","Object160","Object159","Object158","Object157","Object156","Object155","Object154","Object153","Object152","Object151","Object150","Object149","Object148","Object147","Object146","Object145","Object144","Object143","Object142","Object141","Object140","Object139","Object138","Object137","Object136","Object135","Object134","Object133","Object132","Object131","Object130","Object129","Object128","Object127","Object126","Object125","Object124","Object123","Object122","Object121","Object120","Object119","Object118","Object117","Object116","Object115","Object106","Object105","Object104","Object103","Object102","Object101","Object100","Object099","Object098","Object097","Object096","Object095","Object094","Object093","Object092","Object091","Object090","Object089","Object088","Object087","Object086","Object085","Object084","Object083","Object082","Object081","Object080","Object079","Object078","Object077","Object076","Object075","Object074","Object073","Object072","Object071","Object070","Object069","Object068","Object067","Object066","Object065","Object064","Object063","Object062","Object061","Object060","Object059","Object058","Object057","Object056","Object055","Object054","Object053","Object052","Object051","Object050","Object049","Object048","Object047","Object011","Object010","Object009","Object008","Object007","Object006","Object005","Object004","Object003","Object002","low063","low062","low061","low060","low059","low058","low057","low056","low055","low054","low053","low052","low051","low050","low049","low048","low047","low046","low045","low044","low043","low042","low041","low040","low039","low038","low037","low036","low035","low034","low033","low032","low031","low030","low029","low028","low027","low026","low025","low024","low023","low022","low021","low020","low019","low016","low003","low002","low001","low","Ground
+      Light078","Ground Light077","Ground Light076","Ground Light075","Ground Light074","Ground
+      Light073","Ground Light072","Ground Light071","Ground Light070","Ground Light069","Ground
+      Light068","Ground Light067","Ground Light066","Ground Light065","Ground Light064","Ground
+      Light063","Ground Light062","Ground Light061","Ground Light060","Ground Light059","Ground
+      Light058","Ground Light057","Ground Light056","Ground Light055","Ground Light054","Ground
+      Light053","Ground Light052","Ground Light051","Ground Light050","Ground Light049","Ground
+      Light048","Ground Light047","Ground Light046","Ground Light045","Ground Light044","Ground
+      Light043","Ground Light042","Ground Light041","Ground Light040","Ground Light039","Ground
+      Light038","Ground Light037","Ground Light036","Ground Light035","Ground Light034","Ground
+      Light033","Ground Light032","Ground Light031","Ground Light030","Ground Light029","Ground
+      Light028","Ground Light027","Ground Light026","Ground Light025","Ground Light024","Ground
+      Light023","Ground Light022","Ground Light021","Ground Light020","Ground Light019","Ground
+      Light018","Ground Light017","Ground Light016","Ground Light015","Ground Light014","Ground
+      Light013","Ground Light012","Ground Light011","Ground Light010","Ground Light009","Ground
+      Light008","Ground Light007","Ground Light006","Ground Light005","Ground Light004","Ground
+      Light003","Ground Light002","Ground Light001","Ground Light","Flash Light006","Flash
+      Light005","Flash Light004","Flash Light003","Flash Light002","Flash Light001","Flash
+      Light","Bridge pillar B","Bridge pillar A","Bridge KL","Box003","Bouy006","Bouy005","Bouy004","Bouy003","Bouy002","Bouy001","Bouy","Banner
+      A008","Banner A007","Banner A006","Banner A005","Banner A004","Banner A003","Banner
+      A002","Banner A001","Banner A"],"padding":[75,75,75,75,75,75,75,75,75,75,75,75,75,75,53,46,53,59,59,46,53,59,46,53,13,19,19,19,24,9,8,6,6,7,7,7,6,26,30,19,19,27,22,28,19,22,19,15,19,15,19,19,15,100,100,100,100,100,100,100,100,100,100,100,100,23,75,67,75,75,67,75,75,75,75,67,75,75,75,75,31,141,124,130,103,56,56,61,55,52,77,79,46,50,54,71,46,42,40,55,54,42,76,70,68,33,38,66,46,44,41,49,76,55,50,42,50,67,67,60,50,10,8,10,10,9,10,11,9,9,10,9,10,12,7,8,9,9,9,7,8,12,8,6,7,9,9,6,7,6,8,7,5,6,6,7,5,5,9,4,5,4,4,3,3,4,23,24,25,20,23,22,24,23,23,21,22,20,18,20,19,21,24,24,24,23,21,21,23,22,23,21,20,21,19,19,22,19,21,23,20,23,20,19,19,17,17,21,19,20,20,20,21,19,20,20,18,18,21,21,20,21,19,19,18,16,8,11,7,4,5,5,5,5,6,6,24,53,55,55,29,47,26,30,18,18,18,23,18,28,18,23,18,22,22,26,15,18,23,16,23,23,22,30,30,30,30,25,25,19,25,25,22,19,29,22,22,22,26,30,32,19,19,19,19,19,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,256,104,104,104,104,104,104,104,7,7,142,26,66,68,67,68,66,67,68,177,177,177,177,177,177,177,177,177],"unwrapper":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]}'
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 220
+    meshCompression: 1
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 55
+    normalImportMode: 1
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 220
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 0
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

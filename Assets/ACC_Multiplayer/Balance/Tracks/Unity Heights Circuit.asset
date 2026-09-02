@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ed35712e248f4fb2c3bedccffae89, type: 3}
+  m_Name: Unity Heights Circuit
+  m_EditorClassIdentifier: 
+  Unlock: 3
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 11400000, guid: 3e778b69baee53841887db26be4be228, type: 2}
+  AdsNeededCount: 0
+  ShowProperty: 1
+  m_TrackName: Unity Heights Circuit
+  m_TrackIcon: {fileID: 21300000, guid: a8a44cd549a810d45b15066161afc12c, type: 3}
+  m_LoadingImage: {fileID: 21300000, guid: 6018a79f47306b84590be3bbc884f0aa, type: 3}
+  m_SceneName: Unity Heights Circuit
+  m_GameController: {fileID: 8678985823842621431, guid: 34ae8f42e08648443969c8b9ea73660c, type: 3}
+  m_LapsCount: 2
+  m_AIsCount: 7
+  m_RegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_MoneyForFirstPlace: 3250
+  m_Location: Gujarat, India
+  m_Description: Climb the iconic Statue of Unity skyline, where the world's tallest
+    statue and the Narmada valley frame an unforgettable hill-country chase.
+  m_IsDownloadable: 1
+  m_AddressableKey: Assets/ACC_Multiplayer/Scenes/Unity Heights Circuit.unity

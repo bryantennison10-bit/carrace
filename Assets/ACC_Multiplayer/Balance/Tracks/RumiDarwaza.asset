@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ed35712e248f4fb2c3bedccffae89, type: 3}
+  m_Name: RumiDarwaza
+  m_EditorClassIdentifier: 
+  Unlock: 3
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 11400000, guid: 6d129e4c06ce4e54fb3b2d840c66887e, type: 2}
+  AdsNeededCount: 3
+  ShowProperty: 1
+  m_TrackName: RumiDarwaza
+  m_TrackIcon: {fileID: 21300000, guid: b74d3d5dbfc837341a74fa57e97ab9c4, type: 3}
+  m_LoadingImage: {fileID: 21300000, guid: 7ceeb514d4602e049a45e1c9b3625068, type: 3}
+  m_SceneName: RumiDarwaza
+  m_GameController: {fileID: 3326135887987969837, guid: d29aa429427b4b7488d9e9ab52e2bb40, type: 3}
+  m_LapsCount: 2
+  m_AIsCount: 7
+  m_RegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_MoneyForFirstPlace: 4500
+  m_Location: Uttar Pradesh, India
+  m_Description: Race beneath the soaring arch of Rumi Darwaza, where Awadhi heritage
+    and the elegance of old Lucknow set a royal stage for high-speed glory.
+  m_IsDownloadable: 1
+  m_AddressableKey: Assets/ACC_Multiplayer/Scenes/RumiDarwaza.unity

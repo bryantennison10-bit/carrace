@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c63a8e8f34bb5447b0cf9c9cfc581b2, type: 3}
+  m_Name: AMG 2
+  m_EditorClassIdentifier: 
+  Unlock: 1
+  Price: 85000
+  CompleteTrackForUnlock: {fileID: 0}
+  ShowProperty: 1
+  m_CarCaption: AMGOR X
+  m_CarPrefabForSelectMenu: {fileID: 0}
+  m_CarPrefab: {fileID: 6566859698352702490, guid: 650c570102a1c804494cdb7ccd414db4, type: 3}
+  m_AvailibleColors:
+  - m_Color: {r: 0, g: 0, b: 0, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.8627451, g: 0.8627451, b: 0.8627451, a: 1}
+    m_Smoothness: 0.8
+  - m_Color: {r: 0.9490196, g: 0.69411767, b: 0, a: 1}
+    m_Smoothness: 0.8
+  - m_Color: {r: 1, g: 0, b: 0, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 0.9607843, g: 0.39215687, b: 0, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 0, g: 0.58431375, b: 0.15294118, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0, g: 0.7137255, b: 0.65882355, a: 1}
+    m_Smoothness: 0
+  m_Description: Car description

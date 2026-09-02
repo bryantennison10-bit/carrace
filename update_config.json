@@ -1,0 +1,17 @@
+{
+  "latest_version_code": 60,
+  "min_version_code": 1,
+  "addressables_version": 60,
+
+  "latest_version_code_ios": 60,
+  "min_version_code_ios": 1,
+  "addressables_version_ios": 60,
+
+  "play_store_url": "market://details?id=com.ANSHJAINGLOBALNETWORS.ICR",
+  "app_store_url": "",
+
+  "update_title": "Update Available",
+  "update_message": "A new version of ICR is available with new content, cars and improvements. Update now for the best experience!",
+  "force_update_message": "This version is no longer supported. Please update to continue playing ICR.",
+  "addressables_update_message": "Downloading new content... Please wait."
+}

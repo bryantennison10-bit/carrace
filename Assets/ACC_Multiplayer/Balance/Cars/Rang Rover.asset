@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c63a8e8f34bb5447b0cf9c9cfc581b2, type: 3}
+  m_Name: Rang Rover
+  m_EditorClassIdentifier: 
+  Unlock: 1
+  Price: 5000
+  CompleteTrackForUnlock: {fileID: 0}
+  AdsNeededCount: 0
+  ShowProperty: 1
+  m_CarCaption: Rangerox Titan
+  m_CarPrefabForSelectMenu: {fileID: 0}
+  m_CarPrefab: {fileID: 7844525367928744367, guid: 556538c787a62874bb3dc528ecc1b710, type: 3}
+  m_AvailibleColors:
+  - m_Color: {r: 0.5411765, g: 0.56078434, b: 0.58431375, a: 1}
+    m_Smoothness: 0.455
+  - m_Color: {r: 0.6509804, g: 0.6627451, b: 0.6784314, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.82641506, g: 0.09355526, b: 0.017151993, a: 1}
+    m_Smoothness: 0.9
+  - m_Color: {r: 0.35395512, g: 0.41173795, b: 0.82641506, a: 1}
+    m_Smoothness: 0.91
+  - m_Color: {r: 0.12156863, g: 0.22745098, b: 0.37254903, a: 1}
+    m_Smoothness: 0.9
+  - m_Color: {r: 0.78113204, g: 0.57229525, b: 0.18128152, a: 1}
+    m_Smoothness: 0.89
+  - m_Color: {r: 0.047058824, g: 0.047058824, b: 0.047058824, a: 1}
+    m_Smoothness: 0.348
+  m_Description: Car description

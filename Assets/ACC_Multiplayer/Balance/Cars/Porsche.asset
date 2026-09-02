@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c63a8e8f34bb5447b0cf9c9cfc581b2, type: 3}
+  m_Name: Porsche
+  m_EditorClassIdentifier: 
+  Unlock: 1
+  Price: 30000
+  CompleteTrackForUnlock: {fileID: 0}
+  ShowProperty: 1
+  m_CarCaption: Porscha GT-X
+  m_CarPrefabForSelectMenu: {fileID: 0}
+  m_CarPrefab: {fileID: 5735444098904420035, guid: 168d188697dbebb459911b3fcc7c36b6, type: 3}
+  m_AvailibleColors:
+  - m_Color: {r: 0.90188676, g: 0.8747163, b: 0.07997859, a: 1}
+    m_Smoothness: 0
+  - m_Color: {r: 0.1264507, g: 0.7735849, b: 0.056924086, a: 1}
+    m_Smoothness: 0.8
+  - m_Color: {r: 0.7509433, g: 0.04959049, b: 0.04959049, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 0, g: 0.47143176, b: 0.97735846, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 1, g: 0.5546805, b: 0, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.7970253, g: 0.76479167, b: 0.81886786, a: 1}
+    m_Smoothness: 0
+  - m_Color: {r: 0, g: 0, b: 0, a: 1}
+    m_Smoothness: 1
+  m_Description: Car description

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c63a8e8f34bb5447b0cf9c9cfc581b2, type: 3}
+  m_Name: baleno
+  m_EditorClassIdentifier: 
+  Unlock: 0
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 0}
+  ShowProperty: 0
+  m_CarCaption: Balenza Swift
+  m_CarPrefabForSelectMenu: {fileID: 0}
+  m_CarPrefab: {fileID: 4775218310067002556, guid: dbb74ff3de8559a41871d71a71db2099, type: 3}
+  m_AvailibleColors:
+  - m_Color: {r: 0.06440012, g: 0.15528993, b: 0.2528302, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 0.9411765, g: 0.2901961, b: 0, a: 1}
+    m_Smoothness: 0
+  - m_Color: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
+    m_Smoothness: 0.8
+  - m_Color: {r: 0.8792453, g: 0.077970766, b: 0.077970766, a: 1}
+    m_Smoothness: 0.25
+  - m_Color: {r: 0, g: 0.34117648, b: 0.72156864, a: 1}
+    m_Smoothness: 1
+  - m_Color: {r: 0.9607843, g: 0.9607843, b: 0.9529412, a: 1}
+    m_Smoothness: 0.124
+  - m_Color: {r: 0, g: 0, b: 0, a: 1}
+    m_Smoothness: 1
+  m_Description: Car

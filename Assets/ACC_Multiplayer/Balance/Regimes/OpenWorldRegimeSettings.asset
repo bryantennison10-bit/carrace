@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 92d25942ab0d64e15bd3ef653aae993f, type: 3}
+  m_Name: OpenWorldRegimeSettings
+  m_EditorClassIdentifier: 
+  m_RegimeSceneName: OpenWorldRegimeScene
+  m_AvailableCars:
+  - {fileID: 11400000, guid: ebc68023415e922488cba5db831940cb, type: 2}
+  - {fileID: 11400000, guid: 9d2daad0717ba934ab97b15221339cee, type: 2}
+  - {fileID: 11400000, guid: 086292f8582d9dc4188700334a0dd299, type: 2}
+  - {fileID: 11400000, guid: 389855a0a88a41d43bda96d7ec39c86b, type: 2}
+  - {fileID: 11400000, guid: 14eaa5070cf41f44aab78e94603814f5, type: 2}
+  - {fileID: 11400000, guid: ea1cb8f91107c87479d16e9fe99fe6ca, type: 2}
+  - {fileID: 11400000, guid: 97e84d61973934e4ba6405cbe1bef212, type: 2}
+  - {fileID: 11400000, guid: c531a0a285a8b0b47be176dee4239d66, type: 2}
+  - {fileID: 11400000, guid: efefc785cc5b24d4b9a78328e92e51a5, type: 2}
+  - {fileID: 11400000, guid: a98b109f765f0834a9ea46719554546d, type: 2}
+  - {fileID: 11400000, guid: 1df858139ef652f4899bab5d25832b38, type: 2}
+  - {fileID: 11400000, guid: b05b6c7ffddf7af4691b44dba235065a, type: 2}
+  - {fileID: 11400000, guid: 0387ed135e4118e48b41ca04e37a1d0d, type: 2}
+  - {fileID: 11400000, guid: 7430f28445becd346b8e12f701a00c7b, type: 2}
+  - {fileID: 11400000, guid: c3f4069fc5b194e48a00ba294d6bb6ed, type: 2}
+  - {fileID: 11400000, guid: 5631bbc005f8d5b47adbc2e0484843db, type: 2}
+  - {fileID: 11400000, guid: b180f77a2d023544cb243b4a83832dd5, type: 2}
+  - {fileID: 11400000, guid: eee58d814c95a6a48a323094cc406d74, type: 2}
+  - {fileID: 11400000, guid: 2235814d3af6f7747b09b39202ae06d8, type: 2}
+  - {fileID: 11400000, guid: b58a3013c5552ac46bcdf07a5cf6bf95, type: 2}
+  m_AiConfog:
+    MaxSpeed: 170
+    MinSpeed: 70
+    AccelSensitivity: 1
+    BrakeSensitivity: 1
+    ReverceWaitTime: 1.5
+    ReverceTime: 1
+    BetweenReverceTimeForReset: 8
+    OffsetToFirstTargetPoint: 5
+    SpeedFactorToFirstTargetPoint: -0.4
+    OffsetToSecondTargetPoint: 8
+    SpeedFactorToSecondTargetPoint: 0.8
+    LookAngleSppedFactor: 30
+    SetSteerAngleSensitivity: 5
+  m_RegimeCaption: OpenWorld
+  m_RegimeImage: {fileID: 0}
+  m_CarDriftConfig:
+    EnableSteerAngleMultiplier: 1
+    MinSteerAngleMultiplier: 0.05
+    MaxSteerAngleMultiplier: 1
+    MaxSpeedForMinAngleMultiplier: 300
+    SteerAngleChangeSpeed: 180
+    MinSpeedForSteerHelp: 20
+    HelpSteerPower: 0.2
+    OppositeAngularVelocityHelpPower: 0.01
+    PositiveAngularVelocityHelpPower: 0
+    MaxAngularVelocityHelpAngle: 45
+    AngularVelucityInMaxAngle: 0.5
+    AngularVelucityInMinAngle: 2
+    HandBrakeForwardStiffness: 0.5
+    HandBrakeSidewaysStiffness: 0.2
+  m_FrontWheelsConfig:
+    IsFoldout: 0
+    IsFullConfig: 0
+    Mass: 0
+    Radius: 0
+    WheelDampingRate: 0
+    SuspensionDistance: 0
+    ForceAppPointDistance: 0
+    Center: {x: 0, y: 0, z: 0}
+    Spring: 0
+    Damper: 0
+    TargetPoint: 0
+    ForwardFriction: 0.3
+    SidewaysFriction: 0.7
+  m_RearWheelsConfig:
+    IsFoldout: 0
+    IsFullConfig: 0
+    Mass: 0
+    Radius: 0
+    WheelDampingRate: 0
+    SuspensionDistance: 0
+    ForceAppPointDistance: 0
+    Center: {x: 0, y: 0, z: 0}
+    Spring: 0
+    Damper: 0
+    TargetPoint: 0
+    ForwardFriction: 0.5
+    SidewaysFriction: 0.8

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 885ed35712e248f4fb2c3bedccffae89, type: 3}
+  m_Name: Delhi
+  m_EditorClassIdentifier: 
+  Unlock: 3
+  Price: 0
+  CompleteTrackForUnlock: {fileID: 11400000, guid: 053724e3909886848983f665ed843404, type: 2}
+  AdsNeededCount: 0
+  ShowProperty: 1
+  m_TrackName: Delhi
+  m_TrackIcon: {fileID: 21300000, guid: 73806d4666104c744bbfd0b7f0a69ad4, type: 3}
+  m_LoadingImage: {fileID: 21300000, guid: 95a4027d19179704a8e9090762709b8b, type: 3}
+  m_SceneName: Delhi
+  m_GameController: {fileID: 8655222483643089924, guid: 58b3c1ef78441d64185c7eac9351bc45, type: 3}
+  m_LapsCount: 2
+  m_AIsCount: 7
+  m_RegimeSettings: {fileID: 11400000, guid: 93a435292f036614f8eaf1dda24da965, type: 2}
+  m_MoneyForFirstPlace: 3000
+  m_Location: Delhi, India
+  m_Description: Burn through the heart of India's capital, where Mughal monuments
+    and modern skylines blur past in a high-speed tribute to Dilli.
+  m_IsDownloadable: 1
+  m_AddressableKey: Assets/ACC_Multiplayer/Scenes/Delhi.unity

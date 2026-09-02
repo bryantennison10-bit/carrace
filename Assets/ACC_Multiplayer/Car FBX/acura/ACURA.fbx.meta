@@ -1,0 +1,319 @@
+fileFormatVersion: 2
+guid: 343b3543baf31dc4c82f533ad500aecf
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Acura_NSXTypeSRewardRecycled_2022_CallipersCalliperA_Zo_565f00e
+    second: {fileID: 2100000, guid: 0eddf154b7dfbb745ae0f25bd1e5e90e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Acura_NSXTypeSRewardRecycled_2022_Wheel1B_3D_3DWheel1B_Material
+    second: {fileID: 2100000, guid: 7252f64e15bf6bc45a6b361d4dd0c536, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Glass_
+    second: {fileID: 2100000, guid: f2e62d0339c2461428c2ac30559b9875, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Jaguar F-Type
+    second: {fileID: 2100000, guid: a5a002f2b914ce846859ec65464442ec, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Base_Material1
+    second: {fileID: 2100000, guid: 545aad56687cd394a806d08d70149de4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Carbon1M_Material1
+    second: {fileID: 2100000, guid: 2561e048804118f45ae6c2ac9d82ae75, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Coloured_Material1
+    second: {fileID: 2100000, guid: c095c5feae1b3064ea72ca01615e2470, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Grille1_Material1
+    second: {fileID: 2100000, guid: 0c47c0aa077726a4d987d1052b6a1562, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Grille2_Material1
+    second: {fileID: 2100000, guid: 237239e3d92c26940b0890dc7e6ef2b1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Grille3_Material1
+    second: {fileID: 2100000, guid: 4b276dc642e090c4c990557c053b364c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Grille4_Material1
+    second: {fileID: 2100000, guid: cc682dc9fc9cf7940bf5bdd44cd327e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Interior_Material1
+    second: {fileID: 2100000, guid: cb5886f3f42e47e46ae4eb3d23646b23, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Light_Material1
+    second: {fileID: 2100000, guid: 1d196ec5e1cd2734080b5ae0a83f9608, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Paint_Material1
+    second: {fileID: 2100000, guid: 3be638f754949204ebabe54f67c3b0aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_SeatBelt_Material1
+    second: {fileID: 2100000, guid: 161c2dbedb5fce84b912109dba65045e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Window_Material1
+    second: {fileID: 2100000, guid: dd8ad72003e66394d87214de91b55a0d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: NSX_Window_Material1.001
+    second: {fileID: 2100000, guid: 5ed7a93bd8e78964ab7db4d8ab755ebe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RED LED
+    second: {fileID: 2100000, guid: 44ffc096997b16b40b755624b9e2f212, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: WHITE LED
+    second: {fileID: 2100000, guid: 38d4c621d8713d84f8907a2168124a9d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong1
+    second: {fileID: 2100000, guid: e1e6cfe04bef45d4babfc228e2bdaef0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: phong2
+    second: {fileID: 2100000, guid: c0949530b13c4044fadfe635250b8453, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: white drls
+    second: {fileID: 2100000, guid: c86e2d382634d2f429420da6cbbc1a6b, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Acura_NSXTypeS_2022_CalliperA_Zone_Diffuse
+    second: {fileID: 2800000, guid: bbe768786d49101478953c4964622fb7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Acura_NSXTypeS_2022_Wheel1A_Normal
+    second: {fileID: 2800000, guid: 76ff02d56d5c0a049abce2ba9ba9f1a6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Acura_NSXTypeS_2022_Wheel1B_DiffuseAOSO
+    second: {fileID: 2800000, guid: b64c757993698004da34e05d6a025b39, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: BACK LIT
+    second: {fileID: 2800000, guid: f1549c584121a3947bfd6724d97931b0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille1_DiffuseAOSO
+    second: {fileID: 2800000, guid: ae7131bfa78bd8040809338200019862, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille1_Normal
+    second: {fileID: 2800000, guid: 066f6beab67b4ed45894872ea093723c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille2_DiffuseAOSO
+    second: {fileID: 2800000, guid: fe1e1b5225050a845954133f60c41fa6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille2_Normal
+    second: {fileID: 2800000, guid: 0c8c7ab2c633eca4eb6794d28a398d5b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille3_DiffuseAOSO
+    second: {fileID: 2800000, guid: b9817147ca2c8344b91d2f7ebdee06e6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille3_Normal
+    second: {fileID: 2800000, guid: f38ac4f906ebfdc4db329a0b35d3380f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille4_DiffuseAOSO
+    second: {fileID: 2800000, guid: 4d6d295e555f1d1409983edb3af082e4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille4_Normal
+    second: {fileID: 2800000, guid: 3e0a1ff37499265448b3e0b539d0901f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille5_DiffuseAOSO
+    second: {fileID: 2800000, guid: a7ca3d9bf55661a40ad78a66e6a3e41c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Grille5_Normal
+    second: {fileID: 2800000, guid: b89ac4bd1d24ad54383e54c3aa3020d6, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Interior_DiffuseAOSO
+    second: {fileID: 2800000, guid: acd929886c86f6d499f21de0c463d941, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Interior_Normal
+    second: {fileID: 2800000, guid: 04cb175cb1dbae8469c1c707dbd1ff07, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_Light_Diffuse
+    second: {fileID: 2800000, guid: 70f35bec8b2a6014dab300da16f56871, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Honda_NSXReward_2017_ManufacturerPlate_Diffuse
+    second: {fileID: 2800000, guid: 5577565a66fe59c49803a51ca3f562b9, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: common_carbon05_black_diff
+    second: {fileID: 2800000, guid: 64dc593abbb982846af4ce99aba8d378, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: common_carbon05_norm
+    second: {fileID: 2800000, guid: 03614bd365031c649bf8dfd6e5b2aa3f, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,374 @@
+fileFormatVersion: 2
+guid: 35a8da89349bacc4bae462bc185bbe0e
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Castle Wall Black.001
+    second: {fileID: 2100000, guid: 39ad485b2ce026b48b1d4e301779baee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ChatGPT Image Mar 12, 2026, 01_20_25 PM.001
+    second: {fileID: 2100000, guid: 7ee355ceed100604994f84babda431d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GHAT.001
+    second: {fileID: 2100000, guid: 084a09b5979d08c438743ceac4bc83f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GOLD PILLAR.001
+    second: {fileID: 2100000, guid: b130e3b5465dc9740a2c645dd0133367, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: GROUND.001
+    second: {fileID: 2100000, guid: 7c39d8022d9e8864ba0e5204d3a3c2fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material
+    second: {fileID: 2100000, guid: 176014dc53147eb4e99cfe2138bf8fba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.001
+    second: {fileID: 2100000, guid: c8a31a8f48d67d64d92d51ac2f6ed3f9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.002
+    second: {fileID: 2100000, guid: 7db38914057f2584f924a9d72cccd87e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.003
+    second: {fileID: 2100000, guid: 961a17013207c064e957ac6013986759, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.017
+    second: {fileID: 2100000, guid: 99f55ad4ecc77624c88d869b2a188f47, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.018
+    second: {fileID: 2100000, guid: 597d658478e8a934da637dc7366a9fda, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.019
+    second: {fileID: 2100000, guid: 23e57cf23ddb89343a014d343eed5443, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.020
+    second: {fileID: 2100000, guid: 4ad087709a45da54abcacb4c031884b5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.024
+    second: {fileID: 2100000, guid: f65932e87cbf8d843b1de970e86a0631, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.025
+    second: {fileID: 2100000, guid: 4d69539791960be43832ca95dbf9aaba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.028
+    second: {fileID: 2100000, guid: bb6ff4cb1a785a9468ea4687fd98dfc0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.029
+    second: {fileID: 2100000, guid: 274402e03fbe99d4c9b4e73dfab6fcaf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.030
+    second: {fileID: 2100000, guid: 843cfc5168bea5342b5a81cf1e8ba01e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.031
+    second: {fileID: 2100000, guid: eed121df2a0c88d4e9da3ab20cb2b08d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Material.047
+    second: {fileID: 2100000, guid: c04b356b74973484cbaa0c07e25a9003, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PILLAR.001
+    second: {fileID: 2100000, guid: c4a5542b057bbf54081903ba3231bb38, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SHIVA
+    second: {fileID: 2100000, guid: 7b8ab4588839cd74d832b7056259b82d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Texturelabs_Concrete_125M.001
+    second: {fileID: 2100000, guid: 5bcef3aea80e87240a8e986b054f1084, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Texturelabs_Fabric_155L.001
+    second: {fileID: 2100000, guid: 2c26972d6fb461c4aab4dfc7102357bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: bhagwan shiv.001
+    second: {fileID: 2100000, guid: 7dd416d1c4bc5af4482ba07dfe872576, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ebb1924d781e2da6fe48343720758fd6
+    second: {fileID: 2100000, guid: 37b2818209cc31f4186b6707a966e7d8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(1).001
+    second: {fileID: 2100000, guid: 177d73eb1aa3fc741a29195eec841505, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(2).001
+    second: {fileID: 2100000, guid: 3379288942861f1458c87dd412a5ee66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(3).001
+    second: {fileID: 2100000, guid: a3082a2568eb4ce4cbc98800e25c74e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(4).001
+    second: {fileID: 2100000, guid: 29ea8d47f66fc9148bac598e1ae54c4b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house.001
+    second: {fileID: 2100000, guid: 5f2d595bb29d0d645a46e094d4d95885, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ganpati_ji-removebg-preview
+    second: {fileID: 2100000, guid: ef1af0b7f70ad374a8b746ac6d839774, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: ghhat 1.001
+    second: {fileID: 2100000, guid: fbc3f9e445a8ae44a95111eb96c13496, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: temple.001
+    second: {fileID: 2100000, guid: 85179a038ace126428f3144f3fb63fbf, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: 7eddd33bd803f32403836daf7a375e53
+    second: {fileID: 2800000, guid: d4d2dd2ac2e706d48b4b881c2deb7467, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ChatGPT Image Mar 11, 2026, 02_46_29 PM
+    second: {fileID: 2800000, guid: f4d460ff795107240bc25191f1db1732, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ChatGPT Image Mar 11, 2026, 09_57_58 PM
+    second: {fileID: 2800000, guid: 6a1f06f0852cae5499724215117ca3f0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ChatGPT Image Mar 12, 2026, 01_20_25 PM
+    second: {fileID: 2800000, guid: 6b4986c959eea8b479eebefc0c397bc7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Texturelabs_Concrete_125M
+    second: {fileID: 2800000, guid: e1c82bb4548f3ba4e98fc63b9d6bd4c8, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Texturelabs_Fabric_155L
+    second: {fileID: 2800000, guid: 89e7757e3766e6540a9501587eacfafc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Texturelabs_Paper_120L
+    second: {fileID: 2800000, guid: 9892627246387d94b9efd6866a2bee95, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: bhagwan shiv
+    second: {fileID: 2800000, guid: 33bc8271242685b4788cc6d46ab6019a, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: brick-19_diffuse
+    second: {fileID: 2800000, guid: 4f7b16b07bd13264a8882e6de191c9f7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ebb1924d781e2da6fe48343720758fd6
+    second: {fileID: 2800000, guid: eac1f433ec6cff5468f7df292562d6b4, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house
+    second: {fileID: 2800000, guid: f323aa5d19afc6a40baf61d01572873c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(1)
+    second: {fileID: 2800000, guid: cfe02349d197821499aaf8182a5ab490, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(2)
+    second: {fileID: 2800000, guid: 4ca31379b42d4854e99c9f4861aac4fc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(3)
+    second: {fileID: 2800000, guid: 70b5997e5a3eb74458d1eee2f8e10e4c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ganpati tent house(4)
+    second: {fileID: 2800000, guid: 46fb58571d162e046bf9ae9970f50592, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: ganpati_ji-removebg-preview
+    second: {fileID: 2800000, guid: 039ad5739f12f1149a91ae0843615708, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: natural ground
+    second: {fileID: 2800000, guid: 65d5ebc00e25ffe459717cd3b3e29d23, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: temple
+    second: {fileID: 2800000, guid: 4d215a0a55f33594c83f05f2608bbc6e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: water
+    second: {fileID: 2800000, guid: 01456ebf8fcb4274a8001ffbe36b0e88, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
