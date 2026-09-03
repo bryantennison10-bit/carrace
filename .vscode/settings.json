@@ -51,6 +51,6 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "ICR_22Jan_V1.slnx",
+    "dotnet.defaultSolution": "carrace.slnx",
     "python-envs.defaultEnvManager": "ms-python.python:system"
 }
